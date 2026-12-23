@@ -1,0 +1,4 @@
+WARNING:TrapManager:Trap skipped for `ego0` scheduled to start between `0.0` and `0.0` because simulation skipped to simulation time `3.9`
+WARNING:TrapManager:Trap skipped for `ego1` scheduled to start between `0.0` and `0.0` because simulation skipped to simulation time `3.9`
+WARNING:TrapManager:Trap skipped for `ego2` scheduled to start between `0.0` and `0.0` because simulation skipped to simulation time `3.9`
+{'chassis': [], 'sumo_process': False, 'sumo_version': [], 'providers': ['AgentPhysicsProvider', 'DirectControlProvider', 'MotionPlannerProvider', 'TrajectoryInterpolationProvider', 'LocalTrafficProvider', 'TrafficHistoryProvider', 'SignalProvider'], 'traffic': ['LocalTrafficProvider', 'TrafficHistoryProvider'], 'road_map': 'WaymoMap'} 0

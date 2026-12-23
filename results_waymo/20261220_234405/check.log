@@ -1,0 +1,8 @@
+{'case': 'off', 'A_onset_s': 1.05, 'A_delay_s': 0.0, 'B_onset_s': 1.85, 'B_delay_s': 0.8, 'C_onset_s': 2.65, 'C_delay_s': 1.6, 'AB_min_m': 17.3113, 'BC_min_m': 4.0467, 'attempts': 0}
+{'case': 'one', 'A_onset_s': 1.05, 'A_delay_s': 0.0, 'B_onset_s': 1.35, 'B_delay_s': 0.3, 'C_onset_s': 2.15, 'C_delay_s': 1.1, 'AB_min_m': 22.5819, 'BC_min_m': 4.1959, 'attempts': 5}
+{'case': 'relay', 'A_onset_s': 1.05, 'A_delay_s': 0.0, 'B_onset_s': 1.35, 'B_delay_s': 0.3, 'C_onset_s': 1.4, 'C_delay_s': 0.35, 'AB_min_m': 22.5819, 'BC_min_m': 12.3255, 'attempts': 10}
+{'case': 'outage', 'A_onset_s': 1.05, 'A_delay_s': 0.0, 'B_onset_s': 1.85, 'B_delay_s': 0.8, 'C_onset_s': 2.65, 'C_delay_s': 1.6, 'AB_min_m': 17.3113, 'BC_min_m': 4.0467, 'attempts': 5}
+{'case': 'late', 'A_onset_s': 1.05, 'A_delay_s': 0.0, 'B_onset_s': 1.35, 'B_delay_s': 0.3, 'C_onset_s': 2.15, 'C_delay_s': 1.1, 'AB_min_m': 22.5819, 'BC_min_m': 4.1959, 'attempts': 10}
+{'case': 'relay_repeat', 'A_onset_s': 1.05, 'A_delay_s': 0.0, 'B_onset_s': 1.35, 'B_delay_s': 0.3, 'C_onset_s': 1.4, 'C_delay_s': 0.35, 'AB_min_m': 22.5819, 'BC_min_m': 12.3255, 'attempts': 10}
+background range 40 50
+(428, 21.4)

@@ -1,0 +1,610 @@
+{
+  "g_req": 10.514285714285716,
+  "retreat": {
+    "continued": 0.1999999999,
+    "frozen": 0.01882817024886857,
+    "subintervals": 4000
+  },
+  "paths": {
+    "smooth": {
+      "pair": [
+        [
+          3.78,
+          1.3
+        ],
+        [
+          3.925,
+          1.5
+        ]
+      ],
+      "means": [
+        [
+          16.151990729929302,
+          16.223207006586385,
+          16.19470680597071
+        ],
+        [
+          16.06238318660526,
+          16.060502181946685,
+          15.970465187887779
+        ]
+      ],
+      "G": [
+        10.51178814694893,
+        11.427381364691819
+      ],
+      "D": 2.91181515660004,
+      "max_power": 0.8974154770455767,
+      "cut": -16.079017039544937,
+      "laws": {
+        "persistent": {
+          "sequences": 2,
+          "unsafe": 0.5,
+          "mean_G": 10.969584755820375,
+          "mean_q": 0.7956197805373257,
+          "rules": {
+            "nearest": {
+              "approve": 0.5000000000000033,
+              "joint_error": 0.036354542609542295,
+              "unsafe_given_approval": 0.0727090852190841,
+              "false_among_unsafe": 0.07270908521908459,
+              "max_sequence_false": 0.07270908521908459
+            },
+            "pair_05": {
+              "approve": 0.47370773852279263,
+              "joint_error": 0.025000000000000078,
+              "unsafe_given_approval": 0.052775156424423056,
+              "false_among_unsafe": 0.050000000000000155,
+              "max_sequence_false": 0.050000000000000155
+            },
+            "v3_gate": {
+              "approve": 0.43690539994106414,
+              "joint_error": 0.014578170433753895,
+              "unsafe_given_approval": 0.03336688087563212,
+              "false_among_unsafe": 0.02915634086750779,
+              "max_sequence_false": 0.02915634086750779
+            }
+          }
+        },
+        "at_commit": {
+          "sequences": 4,
+          "unsafe": 0.25,
+          "mean_G": 10.969500839253492,
+          "mean_q": 0.7953434322404309,
+          "rules": {
+            "nearest": {
+              "approve": 0.5000000000000033,
+              "joint_error": 0.018177271304771148,
+              "unsafe_given_approval": 0.03635454260954205,
+              "false_among_unsafe": 0.07270908521908459,
+              "max_sequence_false": 0.07270908521908459
+            },
+            "pair_05": {
+              "approve": 0.47370773852279263,
+              "joint_error": 0.012500000000000039,
+              "unsafe_given_approval": 0.026387578212211528,
+              "false_among_unsafe": 0.050000000000000155,
+              "max_sequence_false": 0.050000000000000155
+            },
+            "v3_gate": {
+              "approve": 0.43690539994106414,
+              "joint_error": 0.007289085216876948,
+              "unsafe_given_approval": 0.01668344043781606,
+              "false_among_unsafe": 0.02915634086750779,
+              "max_sequence_false": 0.02915634086750779
+            }
+          }
+        },
+        "every_block": {
+          "sequences": 256,
+          "unsafe": 0.00390625,
+          "mean_G": 10.969163644115284,
+          "mean_q": 0.7933654563045603,
+          "rules": {
+            "nearest": {
+              "approve": 0.5018227153943289,
+              "joint_error": 0.0002840198641370492,
+              "unsafe_given_approval": 0.0005659765001149227,
+              "false_among_unsafe": 0.07270908521908459,
+              "max_sequence_false": 0.07270908521908459
+            },
+            "pair_05": {
+              "approve": 0.44532902316198525,
+              "joint_error": 0.0001953125000000006,
+              "unsafe_given_approval": 0.0004385802178650213,
+              "false_among_unsafe": 0.050000000000000155,
+              "max_sequence_false": 0.050000000000000155
+            },
+            "v3_gate": {
+              "approve": 0.3719774289977491,
+              "joint_error": 0.00011389195651370231,
+              "unsafe_given_approval": 0.000306179750799857,
+              "false_among_unsafe": 0.02915634086750779,
+              "max_sequence_false": 0.02915634086750779
+            }
+          }
+        }
+      }
+    },
+    "early": {
+      "pair": [
+        [
+          3.87,
+          1.3
+        ],
+        [
+          4.03,
+          1.5
+        ]
+      ],
+      "means": [
+        [
+          16.158581697558148,
+          16.15444049049395,
+          16.12023314096593
+        ],
+        [
+          16.07406938319033,
+          15.988531783402232,
+          15.894655063026827
+        ]
+      ],
+      "G": [
+        10.51369109488855,
+        11.410642935010628
+      ],
+      "D": 2.924952984499927,
+      "max_power": 0.8997449027041434,
+      "cut": -16.019730811679047,
+      "laws": {
+        "persistent": {
+          "sequences": 2,
+          "unsafe": 0.5,
+          "mean_G": 10.962167014949586,
+          "mean_q": 0.8077412595915838,
+          "rules": {
+            "nearest": {
+              "approve": 0.5000000000000001,
+              "joint_error": 0.035902670402521736,
+              "unsafe_given_approval": 0.07180534080504346,
+              "false_among_unsafe": 0.07180534080504347,
+              "max_sequence_false": 0.07180534080504347
+            },
+            "pair_05": {
+              "approve": 0.47487245135207184,
+              "joint_error": 0.025000000000000078,
+              "unsafe_given_approval": 0.05264571555755506,
+              "false_among_unsafe": 0.050000000000000155,
+              "max_sequence_false": 0.050000000000000155
+            },
+            "v3_gate": {
+              "approve": 0.4380439979710502,
+              "joint_error": 0.014458322752800817,
+              "unsafe_given_approval": 0.033006553724670255,
+              "false_among_unsafe": 0.028916645505601635,
+              "max_sequence_false": 0.028916645505601635
+            }
+          }
+        },
+        "at_commit": {
+          "sequences": 4,
+          "unsafe": 0.25,
+          "mean_G": 10.96177482260956,
+          "mean_q": 0.8075624066837683,
+          "rules": {
+            "nearest": {
+              "approve": 0.5000000000000001,
+              "joint_error": 0.017951335201260868,
+              "unsafe_given_approval": 0.03590267040252173,
+              "false_among_unsafe": 0.07180534080504347,
+              "max_sequence_false": 0.07180534080504347
+            },
+            "pair_05": {
+              "approve": 0.47487245135207184,
+              "joint_error": 0.012500000000000039,
+              "unsafe_given_approval": 0.02632285777877753,
+              "false_among_unsafe": 0.050000000000000155,
+              "max_sequence_false": 0.050000000000000155
+            },
+            "v3_gate": {
+              "approve": 0.4380439979710502,
+              "joint_error": 0.007229161376400409,
+              "unsafe_given_approval": 0.016503276862335128,
+              "false_among_unsafe": 0.028916645505601635,
+              "max_sequence_false": 0.028916645505601635
+            }
+          }
+        },
+        "every_block": {
+          "sequences": 256,
+          "unsafe": 0.00390625,
+          "mean_G": 10.961532784155533,
+          "mean_q": 0.8058880252850884,
+          "rules": {
+            "nearest": {
+              "approve": 0.5015382141538842,
+              "joint_error": 0.00028048961251970106,
+              "unsafe_given_approval": 0.0005592587057257415,
+              "false_among_unsafe": 0.07180534080504347,
+              "max_sequence_false": 0.07180534080504347
+            },
+            "pair_05": {
+              "approve": 0.4473759436320538,
+              "joint_error": 0.0001953125000000006,
+              "unsafe_given_approval": 0.0004365735412913399,
+              "false_among_unsafe": 0.050000000000000155,
+              "max_sequence_false": 0.050000000000000155
+            },
+            "v3_gate": {
+              "approve": 0.3735563847147104,
+              "joint_error": 0.00011295564650625639,
+              "unsafe_given_approval": 0.00030237910829049807,
+              "false_among_unsafe": 0.028916645505601635,
+              "max_sequence_false": 0.028916645505601635
+            }
+          }
+        }
+      }
+    },
+    "wait": {
+      "pair": [
+        [
+          3.705,
+          1.3
+        ],
+        [
+          3.84,
+          1.5
+        ]
+      ],
+      "means": [
+        [
+          16.13425401399931,
+          16.23301293291547,
+          16.280093603719386
+        ],
+        [
+          16.03873585764232,
+          16.066853504870505,
+          16.059358393662563
+        ]
+      ],
+      "G": [
+        10.49249493381626,
+        11.419109605977987
+      ],
+      "D": 2.9232979095688996,
+      "max_power": 0.8994535906898143,
+      "cut": -16.118174524131852,
+      "laws": {
+        "persistent": {
+          "sequences": 2,
+          "unsafe": 0.5,
+          "mean_G": 10.955802269897124,
+          "mean_q": 0.7888554535919177,
+          "rules": {
+            "nearest": {
+              "approve": 0.5,
+              "joint_error": 0.035959357974449324,
+              "unsafe_given_approval": 0.07191871594889865,
+              "false_among_unsafe": 0.07191871594889865,
+              "max_sequence_false": 0.07191871594889865
+            },
+            "pair_05": {
+              "approve": 0.4747267953449073,
+              "joint_error": 0.025000000000000078,
+              "unsafe_given_approval": 0.05266186835279987,
+              "false_among_unsafe": 0.050000000000000155,
+              "max_sequence_false": 0.050000000000000155
+            },
+            "v3_gate": {
+              "approve": 0.4281549225133001,
+              "joint_error": 0.012644227679788733,
+              "unsafe_given_approval": 0.029531898420240527,
+              "false_among_unsafe": 0.025288455359577466,
+              "max_sequence_false": 0.025288455359577466
+            }
+          }
+        },
+        "at_commit": {
+          "sequences": 4,
+          "unsafe": 0.25,
+          "mean_G": 10.955362518379525,
+          "mean_q": 0.7884938690484358,
+          "rules": {
+            "nearest": {
+              "approve": 0.5,
+              "joint_error": 0.017979678987224662,
+              "unsafe_given_approval": 0.035959357974449324,
+              "false_among_unsafe": 0.07191871594889865,
+              "max_sequence_false": 0.07191871594889865
+            },
+            "pair_05": {
+              "approve": 0.4747267953449073,
+              "joint_error": 0.012500000000000039,
+              "unsafe_given_approval": 0.026330934176399937,
+              "false_among_unsafe": 0.050000000000000155,
+              "max_sequence_false": 0.050000000000000155
+            },
+            "v3_gate": {
+              "approve": 0.4281549225133001,
+              "joint_error": 0.006322113839894367,
+              "unsafe_given_approval": 0.014765949210120264,
+              "false_among_unsafe": 0.025288455359577466,
+              "max_sequence_false": 0.025288455359577466
+            }
+          }
+        },
+        "every_block": {
+          "sequences": 256,
+          "unsafe": 0.00390625,
+          "mean_G": 10.955332382741862,
+          "mean_q": 0.7861821360110306,
+          "rules": {
+            "nearest": {
+              "approve": 0.5021404599909933,
+              "joint_error": 0.00028093248417538534,
+              "unsafe_given_approval": 0.0005594699223807305,
+              "false_among_unsafe": 0.07191871594889865,
+              "max_sequence_false": 0.07191871594889865
+            },
+            "pair_05": {
+              "approve": 0.4476931469924191,
+              "joint_error": 0.0001953125000000006,
+              "unsafe_given_approval": 0.00043626421648868327,
+              "false_among_unsafe": 0.050000000000000155,
+              "max_sequence_false": 0.050000000000000155
+            },
+            "v3_gate": {
+              "approve": 0.3561415759472523,
+              "joint_error": 9.878302874834948e-05,
+              "unsafe_given_approval": 0.0002773701118315378,
+              "false_among_unsafe": 0.025288455359577466,
+              "max_sequence_false": 0.025288455359577466
+            }
+          }
+        }
+      }
+    },
+    "small": {
+      "pair": [
+        [
+          3.78,
+          1.3
+        ],
+        [
+          3.93,
+          1.5
+        ]
+      ],
+      "means": [
+        [
+          16.144784391874637,
+          16.19384551420583,
+          16.206190950918288
+        ],
+        [
+          16.055484963298596,
+          16.029501123612015,
+          15.985916501503747
+        ]
+      ],
+      "G": [
+        10.3825052975034,
+        11.278960629631065
+      ],
+      "D": 2.8897110535231545,
+      "max_power": 0.8934079187126258,
+      "cut": -16.04490137381294,
+      "laws": {
+        "persistent": {
+          "sequences": 2,
+          "unsafe": 0.5,
+          "mean_G": 10.830732963567232,
+          "mean_q": 0.8684199059400228,
+          "rules": {
+            "nearest": {
+              "approve": 0.4999999999999981,
+              "joint_error": 0.0371246176215661,
+              "unsafe_given_approval": 0.07424923524313248,
+              "false_among_unsafe": 0.0742492352431322,
+              "max_sequence_false": 0.0742492352431322
+            },
+            "pair_05": {
+              "approve": 0.4717039593563116,
+              "joint_error": 0.024999999999998662,
+              "unsafe_given_approval": 0.05299934313486307,
+              "false_among_unsafe": 0.049999999999997324,
+              "max_sequence_false": 0.049999999999997324
+            },
+            "v3_gate": {
+              "approve": 0.35505991564042283,
+              "joint_error": 0.004614723501719875,
+              "unsafe_given_approval": 0.012997027539411994,
+              "false_among_unsafe": 0.00922944700343975,
+              "max_sequence_false": 0.00922944700343975
+            }
+          }
+        },
+        "at_commit": {
+          "sequences": 4,
+          "unsafe": 0.25,
+          "mean_G": 10.830255738124727,
+          "mean_q": 0.8681297456617791,
+          "rules": {
+            "nearest": {
+              "approve": 0.4999999999999981,
+              "joint_error": 0.01856230881078305,
+              "unsafe_given_approval": 0.03712461762156624,
+              "false_among_unsafe": 0.0742492352431322,
+              "max_sequence_false": 0.0742492352431322
+            },
+            "pair_05": {
+              "approve": 0.4717039593563116,
+              "joint_error": 0.012499999999999331,
+              "unsafe_given_approval": 0.026499671567431535,
+              "false_among_unsafe": 0.049999999999997324,
+              "max_sequence_false": 0.049999999999997324
+            },
+            "v3_gate": {
+              "approve": 0.35505991564042283,
+              "joint_error": 0.0023073617508599376,
+              "unsafe_given_approval": 0.006498513769705997,
+              "false_among_unsafe": 0.00922944700343975,
+              "max_sequence_false": 0.00922944700343975
+            }
+          }
+        },
+        "every_block": {
+          "sequences": 256,
+          "unsafe": 0.03125,
+          "mean_G": 10.829791327339414,
+          "mean_q": 0.8660104115448609,
+          "rules": {
+            "nearest": {
+              "approve": 0.5019073668209366,
+              "joint_error": 0.004019265539938952,
+              "unsafe_given_approval": 0.008007982758644961,
+              "false_among_unsafe": 0.12861649727804647,
+              "max_sequence_false": 0.32125206524612726
+            },
+            "pair_05": {
+              "approve": 0.44211429134072283,
+              "joint_error": 0.0029479835450278657,
+              "unsafe_given_approval": 0.006667921853618508,
+              "false_among_unsafe": 0.0943354734408917,
+              "max_sequence_false": 0.2532816169101858
+            },
+            "v3_gate": {
+              "approve": 0.24610894084557383,
+              "joint_error": 0.0007798175964898852,
+              "unsafe_given_approval": 0.0031685870241471557,
+              "false_among_unsafe": 0.024954163087676326,
+              "max_sequence_false": 0.0782432265838684
+            }
+          }
+        }
+      }
+    },
+    "large": {
+      "pair": [
+        [
+          3.78,
+          1.3
+        ],
+        [
+          3.93,
+          1.5
+        ]
+      ],
+      "means": [
+        [
+          16.144784391874637,
+          16.19384551420583,
+          16.200635066656393
+        ],
+        [
+          16.055484963298596,
+          16.029501123612015,
+          15.979799949973513
+        ]
+      ],
+      "G": [
+        10.510818000175405,
+        11.415009298217768
+      ],
+      "D": 2.893987135838734,
+      "max_power": 0.8941918768039082,
+      "cut": -16.070815071731577,
+      "laws": {
+        "persistent": {
+          "sequences": 2,
+          "unsafe": 0.5,
+          "mean_G": 10.962913649196587,
+          "mean_q": 0.7977104583129204,
+          "rules": {
+            "nearest": {
+              "approve": 0.5,
+              "joint_error": 0.036974681261526476,
+              "unsafe_given_approval": 0.07394936252305295,
+              "false_among_unsafe": 0.07394936252305295,
+              "max_sequence_false": 0.07394936252305295
+            },
+            "pair_05": {
+              "approve": 0.4720959384019542,
+              "joint_error": 0.025000000000000078,
+              "unsafe_given_approval": 0.052955338028590405,
+              "false_among_unsafe": 0.050000000000000155,
+              "max_sequence_false": 0.050000000000000155
+            },
+            "v3_gate": {
+              "approve": 0.43412916503849,
+              "joint_error": 0.014483655491613151,
+              "unsafe_given_approval": 0.0333625488864104,
+              "false_among_unsafe": 0.028967310983226302,
+              "max_sequence_false": 0.028967310983226302
+            }
+          }
+        },
+        "at_commit": {
+          "sequences": 4,
+          "unsafe": 0.25,
+          "mean_G": 10.96268828794553,
+          "mean_q": 0.7974607602441974,
+          "rules": {
+            "nearest": {
+              "approve": 0.5,
+              "joint_error": 0.018487340630763238,
+              "unsafe_given_approval": 0.036974681261526476,
+              "false_among_unsafe": 0.07394936252305295,
+              "max_sequence_false": 0.07394936252305295
+            },
+            "pair_05": {
+              "approve": 0.4720959384019542,
+              "joint_error": 0.012500000000000039,
+              "unsafe_given_approval": 0.026477669014295203,
+              "false_among_unsafe": 0.050000000000000155,
+              "max_sequence_false": 0.050000000000000155
+            },
+            "v3_gate": {
+              "approve": 0.43412916503849,
+              "joint_error": 0.0072418277458065755,
+              "unsafe_given_approval": 0.0166812744432052,
+              "false_among_unsafe": 0.028967310983226302,
+              "max_sequence_false": 0.028967310983226302
+            }
+          }
+        },
+        "every_block": {
+          "sequences": 256,
+          "unsafe": 0.00390625,
+          "mean_G": 10.962328657274997,
+          "mean_q": 0.7955135337217666,
+          "rules": {
+            "nearest": {
+              "approve": 0.5018939918203361,
+              "joint_error": 0.0002888646973556756,
+              "unsafe_given_approval": 0.0005755492236676963,
+              "false_among_unsafe": 0.07394936252305295,
+              "max_sequence_false": 0.07394936252305295
+            },
+            "pair_05": {
+              "approve": 0.44275523804302863,
+              "joint_error": 0.0001953125000000006,
+              "unsafe_given_approval": 0.0004411297331303834,
+              "false_among_unsafe": 0.050000000000000155,
+              "max_sequence_false": 0.050000000000000155
+            },
+            "v3_gate": {
+              "approve": 0.368371527369772,
+              "joint_error": 0.00011315355852822774,
+              "unsafe_given_approval": 0.00030717237929913077,
+              "false_among_unsafe": 0.028967310983226302,
+              "max_sequence_false": 0.028967310983226302
+            }
+          }
+        }
+      }
+    }
+  }
+}

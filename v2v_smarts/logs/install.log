@@ -1,0 +1,233 @@
+Retrieving notices: ...working... done
+Channels:
+ - conda-forge
+Platform: osx-arm64
+Collecting package metadata (repodata.json): ...working... done
+Solving environment: ...working... done
+
+## Package Plan ##
+
+  environment location: /Users/dukangshao/Documents/车辆通信实验/.conda-smarts
+
+  added / updated specs:
+    - numpy[version='<2']
+    - pip
+    - pybullet[version='>=3,<4']
+    - python=3.9
+
+
+The following packages will be downloaded:
+
+    package                    |            build
+    ---------------------------|-----------------
+    bullet-cpp-3.25            |   py39hbc50386_4        37.7 MB  conda-forge
+    ------------------------------------------------------------
+                                           Total:        37.7 MB
+
+The following NEW packages will be INSTALLED:
+
+  _openmp_mutex      conda-forge/osx-arm64::_openmp_mutex-4.5-8_kmp_llvm 
+  bullet-cpp         conda-forge/osx-arm64::bullet-cpp-3.25-py39hbc50386_4 
+  bzip2              conda-forge/osx-arm64::bzip2-1.0.8-h4e30115_10 
+  ca-certificates    conda-forge/noarch::ca-certificates-2026.11.20-hbd8a1cb_0 
+  libblas            conda-forge/osx-arm64::libblas-3.11.0-12_h51639a9_openblas 
+  libcblas           conda-forge/osx-arm64::libcblas-3.11.0-12_hb0561ab_openblas 
+  libcxx             conda-forge/osx-arm64::libcxx-23.1.7-hc645fd0_0 
+  libexpat           conda-forge/osx-arm64::libexpat-2.11.0-h367fcd6_0 
+  libffi             conda-forge/osx-arm64::libffi-3.7.0-h47dc5ef_1 
+  libgcc             conda-forge/osx-arm64::libgcc-16.2.0-h3cf6597_8 
+  libgfortran        conda-forge/osx-arm64::libgfortran-16.2.0-h07b0088_8 
+  libgfortran5       conda-forge/osx-arm64::libgfortran5-16.2.0-hdb7a957_8 
+  liblapack          conda-forge/osx-arm64::liblapack-3.11.0-12_hd9741b5_openblas 
+  liblzma            conda-forge/osx-arm64::liblzma-5.8.5-hd9a3630_0 
+  libopenblas        conda-forge/osx-arm64::libopenblas-0.3.34-openmp_h5e6e99c_1 
+  libsqlite          conda-forge/osx-arm64::libsqlite-3.55.0-hcf5279c_100 
+  libxcb             conda-forge/osx-arm64::libxcb-1.17.0-hbffa61f_3 
+  libzlib            conda-forge/osx-arm64::libzlib-1.3.2-hd9a3630_4 
+  llvm-openmp        conda-forge/osx-arm64::llvm-openmp-23.1.7-ha11b98b_0 
+  ncurses            conda-forge/osx-arm64::ncurses-6.6-he64c551_1 
+  numpy              conda-forge/osx-arm64::numpy-1.26.4-py39h7aa2656_0 
+  openssl            conda-forge/osx-arm64::openssl-3.6.5-h55eecbc_0 
+  pip                conda-forge/noarch::pip-25.2-pyh8b19718_0 
+  pthread-stubs      conda-forge/osx-arm64::pthread-stubs-0.4-hb001647_1004 
+  pybullet           conda-forge/osx-arm64::pybullet-3.25-py39he24f47d_4 
+  python             conda-forge/osx-arm64::python-3.9.23-h7139b31_0_cpython 
+  python_abi         conda-forge/noarch::python_abi-3.9-9_cp39 
+  readline           conda-forge/osx-arm64::readline-8.3-hf868849_2 
+  setuptools         conda-forge/noarch::setuptools-80.9.0-pyhff2d567_0 
+  tk                 conda-forge/osx-arm64::tk-8.6.13-hbeba79b_4 
+  tzdata             conda-forge/noarch::tzdata-2026e-h5d301ff_0 
+  wheel              conda-forge/noarch::wheel-0.45.1-pyhd8ed1ab_1 
+  xorg-libx11        conda-forge/osx-arm64::xorg-libx11-1.8.14-hbffa61f_0 
+  xorg-libxau        conda-forge/osx-arm64::xorg-libxau-1.0.12-hb001647_2 
+  xorg-libxdmcp      conda-forge/osx-arm64::xorg-libxdmcp-1.1.5-hb001647_2 
+  xorg-libxext       conda-forge/osx-arm64::xorg-libxext-1.3.7-hb001647_1 
+
+
+
+Downloading and Extracting Packages: ...working... done
+Preparing transaction: ...working... done
+Verifying transaction: ...working... done
+Executing transaction: ...working... WARNING conda.conda_pypi.main:notify_conda_pypi_tip(158): 
+  Did you know? You can install many PyPI packages with conda
+  using conda-pypi. Get started:
+    https://bit.ly/4xXYt0B
+
+done
+#
+# To activate this environment, use
+#
+#     $ conda activate /Users/dukangshao/Documents/车辆通信实验/.conda-smarts
+#
+# To deactivate an active environment, use
+#
+#     $ conda deactivate
+
+Processing ./.work/smarts.C9SfRU
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting gymnasium==0.29.1
+  Downloading gymnasium-0.29.1-py3-none-any.whl.metadata (10 kB)
+Collecting eclipse-sumo==1.20.0
+  Downloading eclipse_sumo-1.20.0-py2.py3-none-macosx_14_0_arm64.whl.metadata (6.2 kB)
+Collecting matplotlib<3.10
+  Downloading matplotlib-3.9.4-cp39-cp39-macosx_11_0_arm64.whl.metadata (11 kB)
+Requirement already satisfied: numpy<2 in ./.conda-smarts/lib/python3.9/site-packages (1.26.4)
+Collecting shapely<2.1
+  Downloading shapely-2.0.7-cp39-cp39-macosx_11_0_arm64.whl.metadata (6.8 kB)
+Requirement already satisfied: setuptools!=50.0,>=41.0.0 in ./.conda-smarts/lib/python3.9/site-packages (from smarts==2.0.1) (80.9.0)
+Collecting click>=7.1.2 (from smarts==2.0.1)
+  Downloading click-8.1.8-py3-none-any.whl.metadata (2.3 kB)
+Collecting psutil>=5.4.8 (from smarts==2.0.1)
+  Downloading psutil-7.2.2-cp36-abi3-macosx_11_0_arm64.whl.metadata (22 kB)
+Collecting tableprint>=0.9.1 (from smarts==2.0.1)
+  Downloading tableprint-0.9.1-py3-none-any.whl.metadata (1.0 kB)
+Collecting trimesh>=3.9.29 (from smarts==2.0.1)
+  Downloading trimesh-4.12.2-py3-none-any.whl.metadata (13 kB)
+Collecting scipy (from smarts==2.0.1)
+  Downloading scipy-1.13.1-cp39-cp39-macosx_12_0_arm64.whl.metadata (60 kB)
+Collecting yattag>=1.14.0 (from smarts==2.0.1)
+  Downloading yattag-1.16.1.tar.gz (29 kB)
+  Preparing metadata (setup.py): started
+  Preparing metadata (setup.py): finished with status 'done'
+Collecting PyYAML>=3.13 (from smarts==2.0.1)
+  Downloading pyyaml-6.0.3-cp39-cp39-macosx_11_0_arm64.whl.metadata (2.4 kB)
+Collecting twisted>=21.7.0 (from smarts==2.0.1)
+  Downloading twisted-26.4.0-py3-none-any.whl.metadata (15 kB)
+Requirement already satisfied: pybullet<4.0,>=3 in ./.conda-smarts/lib/python3.9/site-packages (from smarts==2.0.1) (3.2.5)
+Collecting cloudpickle>=1.3.0 (from smarts==2.0.1)
+  Using cached cloudpickle-3.1.3-py3-none-any.whl.metadata (7.1 kB)
+Collecting Rtree>=0.9.7 (from smarts==2.0.1)
+  Downloading rtree-1.4.1-py3-none-macosx_11_0_arm64.whl.metadata (2.1 kB)
+Collecting typing-extensions>=4.3.0 (from gymnasium==0.29.1)
+  Using cached typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting farama-notifications>=0.0.1 (from gymnasium==0.29.1)
+  Downloading farama_notifications-0.0.6-py3-none-any.whl.metadata (729 bytes)
+Collecting importlib-metadata>=4.8.0 (from gymnasium==0.29.1)
+  Downloading importlib_metadata-8.7.1-py3-none-any.whl.metadata (4.7 kB)
+Collecting contourpy>=1.0.1 (from matplotlib<3.10)
+  Downloading contourpy-1.3.0-cp39-cp39-macosx_11_0_arm64.whl.metadata (5.4 kB)
+Collecting cycler>=0.10 (from matplotlib<3.10)
+  Using cached cycler-0.12.1-py3-none-any.whl.metadata (3.8 kB)
+Collecting fonttools>=4.22.0 (from matplotlib<3.10)
+  Downloading fonttools-4.60.2-cp39-cp39-macosx_10_9_universal2.whl.metadata (113 kB)
+Collecting kiwisolver>=1.3.1 (from matplotlib<3.10)
+  Downloading kiwisolver-1.4.7-cp39-cp39-macosx_11_0_arm64.whl.metadata (6.3 kB)
+Collecting packaging>=20.0 (from matplotlib<3.10)
+  Downloading packaging-26.3-py3-none-any.whl.metadata (3.5 kB)
+Collecting pillow>=8 (from matplotlib<3.10)
+  Downloading pillow-11.3.0-cp39-cp39-macosx_11_0_arm64.whl.metadata (9.0 kB)
+Collecting pyparsing>=2.3.1 (from matplotlib<3.10)
+  Downloading pyparsing-3.3.4-py3-none-any.whl.metadata (5.8 kB)
+Collecting python-dateutil>=2.7 (from matplotlib<3.10)
+  Using cached python_dateutil-3.0.0-py2.py3-none-any.whl.metadata (8.2 kB)
+Collecting importlib-resources>=3.2.0 (from matplotlib<3.10)
+  Using cached importlib_resources-6.5.2-py3-none-any.whl.metadata (3.9 kB)
+Collecting zipp>=3.20 (from importlib-metadata>=4.8.0->gymnasium==0.29.1)
+  Downloading zipp-3.23.1-py3-none-any.whl.metadata (3.6 kB)
+Collecting six>=1.6 (from python-dateutil>=2.7->matplotlib<3.10)
+  Using cached six-1.17.0-py2.py3-none-any.whl.metadata (1.7 kB)
+Collecting tzdata (from python-dateutil>=2.7->matplotlib<3.10)
+  Using cached tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+Collecting future (from tableprint>=0.9.1->smarts==2.0.1)
+  Downloading future-1.0.0-py3-none-any.whl.metadata (4.0 kB)
+Collecting wcwidth (from tableprint>=0.9.1->smarts==2.0.1)
+  Downloading wcwidth-0.9.6-py3-none-any.whl.metadata (26 kB)
+Collecting attrs>=22.2.0 (from twisted>=21.7.0->smarts==2.0.1)
+  Downloading attrs-26.1.0-py3-none-any.whl.metadata (8.8 kB)
+Collecting automat>=24.8.0 (from twisted>=21.7.0->smarts==2.0.1)
+  Downloading automat-25.4.16-py3-none-any.whl.metadata (8.4 kB)
+Collecting constantly>=15.1 (from twisted>=21.7.0->smarts==2.0.1)
+  Downloading constantly-23.10.4-py3-none-any.whl.metadata (1.8 kB)
+Collecting hyperlink>=17.1.1 (from twisted>=21.7.0->smarts==2.0.1)
+  Downloading hyperlink-21.0.0-py2.py3-none-any.whl.metadata (1.5 kB)
+Collecting incremental>=24.7.0 (from twisted>=21.7.0->smarts==2.0.1)
+  Downloading incremental-24.11.0-py3-none-any.whl.metadata (9.5 kB)
+Collecting zope-interface>=5 (from twisted>=21.7.0->smarts==2.0.1)
+  Downloading zope_interface-8.0.1-cp39-cp39-macosx_11_0_arm64.whl.metadata (44 kB)
+Collecting idna>=2.5 (from hyperlink>=17.1.1->twisted>=21.7.0->smarts==2.0.1)
+  Downloading idna-3.20-py3-none-any.whl.metadata (7.2 kB)
+Collecting tomli (from incremental>=24.7.0->twisted>=21.7.0->smarts==2.0.1)
+  Downloading tomli-2.5.0-py3-none-any.whl.metadata (10 kB)
+Downloading gymnasium-0.29.1-py3-none-any.whl (953 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 953.9/953.9 kB 543.0 kB/s  0:00:02
+Downloading eclipse_sumo-1.20.0-py2.py3-none-macosx_14_0_arm64.whl (57.8 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 57.8/57.8 MB 2.6 MB/s  0:00:22
+Downloading matplotlib-3.9.4-cp39-cp39-macosx_11_0_arm64.whl (7.8 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.8/7.8 MB 3.0 MB/s  0:00:02
+Downloading shapely-2.0.7-cp39-cp39-macosx_11_0_arm64.whl (1.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 2.5 MB/s  0:00:01
+Downloading click-8.1.8-py3-none-any.whl (98 kB)
+Using cached cloudpickle-3.1.3-py3-none-any.whl (22 kB)
+Downloading contourpy-1.3.0-cp39-cp39-macosx_11_0_arm64.whl (249 kB)
+Using cached cycler-0.12.1-py3-none-any.whl (8.3 kB)
+Downloading farama_notifications-0.0.6-py3-none-any.whl (2.9 kB)
+Downloading fonttools-4.60.2-cp39-cp39-macosx_10_9_universal2.whl (2.9 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.9/2.9 MB 2.7 MB/s  0:00:01
+Downloading importlib_metadata-8.7.1-py3-none-any.whl (27 kB)
+Using cached importlib_resources-6.5.2-py3-none-any.whl (37 kB)
+Downloading kiwisolver-1.4.7-cp39-cp39-macosx_11_0_arm64.whl (64 kB)
+Downloading packaging-26.3-py3-none-any.whl (129 kB)
+Downloading pillow-11.3.0-cp39-cp39-macosx_11_0_arm64.whl (4.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.7/4.7 MB 3.5 MB/s  0:00:01
+Downloading psutil-7.2.2-cp36-abi3-macosx_11_0_arm64.whl (129 kB)
+Downloading pyparsing-3.3.4-py3-none-any.whl (124 kB)
+Using cached python_dateutil-3.0.0-py2.py3-none-any.whl (94 kB)
+Downloading pyyaml-6.0.3-cp39-cp39-macosx_11_0_arm64.whl (174 kB)
+Downloading rtree-1.4.1-py3-none-macosx_11_0_arm64.whl (436 kB)
+Using cached six-1.17.0-py2.py3-none-any.whl (11 kB)
+Downloading tableprint-0.9.1-py3-none-any.whl (6.8 kB)
+Downloading trimesh-4.12.2-py3-none-any.whl (741 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 741.0/741.0 kB 1.5 MB/s  0:00:00
+Downloading twisted-26.4.0-py3-none-any.whl (3.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.2/3.2 MB 2.3 MB/s  0:00:01
+Downloading attrs-26.1.0-py3-none-any.whl (67 kB)
+Downloading automat-25.4.16-py3-none-any.whl (42 kB)
+Downloading constantly-23.10.4-py3-none-any.whl (13 kB)
+Downloading hyperlink-21.0.0-py2.py3-none-any.whl (74 kB)
+Downloading idna-3.20-py3-none-any.whl (69 kB)
+Downloading incremental-24.11.0-py3-none-any.whl (21 kB)
+Using cached typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+Downloading zipp-3.23.1-py3-none-any.whl (10 kB)
+Downloading zope_interface-8.0.1-cp39-cp39-macosx_11_0_arm64.whl (207 kB)
+Downloading future-1.0.0-py3-none-any.whl (491 kB)
+Downloading scipy-1.13.1-cp39-cp39-macosx_12_0_arm64.whl (30.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 30.3/30.3 MB 4.3 MB/s  0:00:07
+Downloading tomli-2.5.0-py3-none-any.whl (14 kB)
+Using cached tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+Downloading wcwidth-0.9.6-py3-none-any.whl (329 kB)
+Building wheels for collected packages: smarts, yattag
+  Building wheel for smarts (pyproject.toml): started
+  Building wheel for smarts (pyproject.toml): finished with status 'done'
+  Created wheel for smarts: filename=smarts-2.0.1-py3-none-any.whl size=5015777 sha256=3070fe0a9201d9b6e96c6eedbf913479613fddcd7e7c892719b1be601bd8c652
+  Stored in directory: /private/var/folders/yx/slz5gt0d0jn6bdxcx8_b76140000gn/T/pip-ephem-wheel-cache-hnac6u19/wheels/1a/b4/b3/7884d8c1df31fa3d2160a0194ff3fda08a8aec2e912ca3efa1
+  DEPRECATION: Building 'yattag' using the legacy setup.py bdist_wheel mechanism, which will be removed in a future version. pip 25.3 will enforce this behaviour change. A possible replacement is to use the standardized build interface by setting the `--use-pep517` option, (possibly combined with `--no-build-isolation`), or adding a `pyproject.toml` file to the source tree of 'yattag'. Discussion can be found at https://github.com/pypa/pip/issues/6334
+  Building wheel for yattag (setup.py): started
+  Building wheel for yattag (setup.py): finished with status 'done'
+  Created wheel for yattag: filename=yattag-1.16.1-py3-none-any.whl size=15930 sha256=67e8498f7dbe930b70c3afc0d3d109918d2d0807935c1b760a8172a84fdfbe00
+  Stored in directory: /Users/dukangshao/Library/Caches/pip/wheels/cf/f2/35/8117c55b7d22635469f914eb5788ef635682bf9a224dfdfee9
+Successfully built smarts yattag
+Installing collected packages: yattag, farama-notifications, eclipse-sumo, zope-interface, zipp, wcwidth, tzdata, typing-extensions, trimesh, tomli, six, shapely, scipy, Rtree, PyYAML, pyparsing, psutil, pillow, packaging, kiwisolver, idna, future, fonttools, cycler, contourpy, constantly, cloudpickle, click, attrs, tableprint, python-dateutil, incremental, importlib-resources, importlib-metadata, hyperlink, automat, twisted, matplotlib, gymnasium, smarts
+
+Successfully installed PyYAML-6.0.3 Rtree-1.4.1 attrs-26.1.0 automat-25.4.16 click-8.1.8 cloudpickle-3.1.3 constantly-23.10.4 contourpy-1.3.0 cycler-0.12.1 eclipse-sumo-1.20.0 farama-notifications-0.0.6 fonttools-4.60.2 future-1.0.0 gymnasium-0.29.1 hyperlink-21.0.0 idna-3.20 importlib-metadata-8.7.1 importlib-resources-6.5.2 incremental-24.11.0 kiwisolver-1.4.7 matplotlib-3.9.4 packaging-26.3 pillow-11.3.0 psutil-7.2.2 pyparsing-3.3.4 python-dateutil-3.0.0 scipy-1.13.1 shapely-2.0.7 six-1.17.0 smarts-2.0.1 tableprint-0.9.1 tomli-2.5.0 trimesh-4.12.2 twisted-26.4.0 typing-extensions-4.16.0 tzdata-2026.6 wcwidth-0.9.6 yattag-1.16.1 zipp-3.23.1 zope-interface-8.0.1
+eclipse-sumo 1.20.0 is not supported on this platform

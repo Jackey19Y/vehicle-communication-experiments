@@ -1,0 +1,26 @@
+{
+  "reference": {
+    "small": {
+      "reject_to_approve": 7.62410485275359e-07,
+      "approve_to_reject": 5.146838614018616e-07,
+      "new_unsafe_approvals": 5.244289679885451e-09
+    },
+    "large": {
+      "reject_to_approve": 1.9251552552855487e-05,
+      "approve_to_reject": 2.3705514661143924e-05,
+      "new_unsafe_approvals": 5.3892359178519416e-08
+    }
+  },
+  "actual": {
+    "small": {
+      "reject_to_approve": 0.0002645233722303273,
+      "approve_to_reject": 0.0,
+      "new_unsafe_approvals": 1.0554918904910266e-06
+    },
+    "large": {
+      "reject_to_approve": 0.0,
+      "approve_to_reject": 0.010483795292095073,
+      "new_unsafe_approvals": 0.0
+    }
+  }
+}

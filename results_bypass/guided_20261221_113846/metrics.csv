@@ -1,0 +1,4 @@
+case,role,contact_s,contact_v,direction,shift_s,clear_s,min_DE_m,min_other_m,nearest,at_s,offroad,stop_s,end_speed,guided_plans,brake_seconds
+spacing,F1,,,right,4.55,7.2,1.747,3.088,history-vehicle-1674,4.9,0,,11.658,29,0.05
+spacing,F2,,,left,5.65,8.75,1.464,1.055,history-vehicle-1674,2.05,0,,11.623,25,0.45
+spacing,F3,,,same,,8.2,1.914,3.826,F1,4.75,0,,10.259,0,1.75

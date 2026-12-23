@@ -1,0 +1,23 @@
+Passed rotation/translation, rear axle, category and padding checks.
+<All keys matched successfully>
+parameters 14274384
+CFG False max xy error (m) 5.722046e-05 max heading vector error 1.1920929e-06
+CFG True max xy error (m) 0.0 max heading vector error 0.0
+Traceback (most recent call last):
+  File "/Users/dukangshao/Documents/车辆通信实验/v2v_smarts/bypass/direct_test.py", line 66, in <module>
+    check_batch(Path(sys.argv[1]))
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+  File "/Users/dukangshao/Documents/车辆通信实验/v2v_smarts/bypass/direct_test.py", line 56, in check_batch
+    action=actor.act(obs['F1'])
+  File "/Users/dukangshao/Documents/车辆通信实验/v2v_smarts/flow/smarts_adapter.py", line 248, in act
+    return self.act_batch([self],[obs])[0]
+  File "/Users/dukangshao/Documents/车辆通信实验/v2v_smarts/flow/smarts_adapter.py", line 231, in act_batch
+    ready=[a.observe(obs) for a,obs in zip(agents,observations)]
+  File "/Users/dukangshao/Documents/车辆通信实验/v2v_smarts/flow/smarts_adapter.py", line 231, in <listcomp>
+    ready=[a.observe(obs) for a,obs in zip(agents,observations)]
+  File "/Users/dukangshao/Documents/车辆通信实验/v2v_smarts/flow/smarts_adapter.py", line 221, in observe
+    self.features.update(self.roadmap.encode(*anchor(self.history[-1][0],self.geometry),colors))
+  File "/Users/dukangshao/Documents/车辆通信实验/v2v_smarts/flow/smarts_adapter.py", line 116, in encode
+    if not on:raise ValueError('No route lanes visible in the local map')
+ValueError: No route lanes visible in the local map

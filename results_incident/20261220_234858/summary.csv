@@ -1,0 +1,7 @@
+gap,case,incident_s,A_cmd,C_delay,BC_contact_s,BC_min,left_pass,right_pass
+18,off,1.0,1.05,1.6,,3.6,True,True
+18,one,1.0,1.05,1.1,,3.6,True,True
+18,relay,1.0,1.05,0.35,,17.1,True,True
+12,off,1.0,1.05,1.6,4.8,0,True,True
+12,one,1.0,1.05,1.1,4.3,0,True,True
+12,relay,1.0,1.05,0.35,,11.1,True,True

@@ -1,0 +1,24 @@
+{
+  "counts": {
+    "witness": 530,
+    "parameter_boxes": 300,
+    "action_boxes": 220
+  },
+  "marginal": {
+    "ref_gate": {
+      "numerical": 0.8961820561674032,
+      "with_pair": 0.8963251766767858,
+      "padded": 0.9159590875646134
+    },
+    "act_gate": {
+      "numerical": 0.8992110109508553,
+      "with_pair": 0.8993471862086155,
+      "padded": 0.9187216342687207
+    }
+  },
+  "retreat": {
+    "continued": 0.1999999999,
+    "frozen": 0.01882817024886857,
+    "subintervals": 4000
+  }
+}

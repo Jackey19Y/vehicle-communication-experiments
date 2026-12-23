@@ -1,0 +1,10 @@
+{
+  "status": "blocked",
+  "missing": [
+    "nuplan-devkit",
+    "nuplan-v1.1 mini SQLite logs",
+    "nuplan-maps-v1.0 index and GeoPackage"
+  ],
+  "data_root": "/Users/dukangshao/Documents/\u8f66\u8f86\u901a\u4fe1\u5b9e\u9a8c/study/nuplan/dataset",
+  "maps_root": "/Users/dukangshao/Documents/\u8f66\u8f86\u901a\u4fe1\u5b9e\u9a8c/study/nuplan/dataset/maps"
+}

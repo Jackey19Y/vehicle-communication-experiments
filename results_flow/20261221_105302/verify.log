@@ -1,0 +1,9 @@
+rule_one verified 0 plans, 180 steps
+rule_relay verified 0 plans, 180 steps
+flow_one verified 46 plans, 180 steps
+flow_relay verified 14 plans, 180 steps
+flow_off verified 52 plans, 180 steps
+flow_one_repeat verified 46 plans, 180 steps
+CPU measured calls 158 median ms 174.0175420000014 over 100ms 158
+PASS: plans repeated, actions reconstructed, B-C handoff, collision checks
+(422, 21.1)

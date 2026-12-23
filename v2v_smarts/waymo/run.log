@@ -1,0 +1,12 @@
+/Users/dukangshao/Documents/车辆通信实验/results_waymo/20261220_234359
+WARNING:SignalsSensor:could not find signal state corresponding with feature_id=signal_446_2}
+{'chassis': ['BoxChassis', 'BoxChassis', 'BoxChassis', 'BoxChassis', 'BoxChassis', 'BoxChassis', 'BoxChassis', 'BoxChassis', 'BoxChassis', 'BoxChassis', 'BoxChassis', 'BoxChassis', 'BoxChassis', 'BoxChassis', 'BoxChassis', 'BoxChassis', 'BoxChassis', 'BoxChassis', 'BoxChassis', 'BoxChassis', 'BoxChassis', 'BoxChassis', 'BoxChassis', 'BoxChassis', 'BoxChassis', 'BoxChassis', 'BoxChassis', 'BoxChassis', 'BoxChassis', 'BoxChassis', 'BoxChassis', 'BoxChassis', 'BoxChassis', 'BoxChassis', 'BoxChassis', 'BoxChassis', 'BoxChassis', 'BoxChassis', 'BoxChassis', 'BoxChassis', 'BoxChassis', 'BoxChassis', 'BoxChassis', 'BoxChassis', 'BoxChassis', 'BoxChassis', 'BoxChassis', 'BoxChassis', 'BoxChassis', 'BoxChassis', 'BoxChassis', 'BoxChassis', 'BoxChassis'], 'sumo_process': False, 'sumo_version': [], 'providers': ['AgentPhysicsProvider', 'DirectControlProvider', 'MotionPlannerProvider', 'TrajectoryInterpolationProvider', 'LocalTrafficProvider', 'TrafficHistoryProvider', 'SignalProvider'], 'traffic': ['LocalTrafficProvider', 'TrafficHistoryProvider'], 'road_map': 'WaymoMap'} 53
+ego2 0.1 ego2 (-7756.857259635521, -6703.550794436231, 0.0) 446 10.842015630587824 Dimensions(length=3.68, width=1.47, height=1.4) [('history-vehicle-1630', '434_15'), ('history-vehicle-1609', '434_52'), ('ego0', '446_93'), ('ego1', '446_33')]
+ego1 0.1 ego1 (-7774.331886885189, -6703.354483103652, 0.0) 446_33 10.543099570706387 Dimensions(length=3.68, width=1.47, height=1.4) [('history-vehicle-1630', '434_15'), ('history-vehicle-1609', '434_52'), ('ego0', '446_93'), ('ego2', '446')]
+ego0 0.1 ego0 (-7802.76204156847, -6703.76560946955, 0.0) 446_93 10.896565387953329 Dimensions(length=3.68, width=1.47, height=1.4) [('history-vehicle-1630', '434_15'), ('history-vehicle-1609', '434_52'), ('ego1', '446_33'), ('ego2', '446')]
+Traceback (most recent call last):
+  File "/Users/dukangshao/Documents/车辆通信实验/v2v_smarts/waymo/intervene.py", line 100, in <module>
+    try:run(case)
+  File "/Users/dukangshao/Documents/车辆通信实验/v2v_smarts/waymo/intervene.py", line 77, in run
+    background.append(dict(case=case,tick=i,id=v.id,x=v.position[0],y=v.position[1],heading=float(v.heading),length=v.dimensions.length,width=v.dimensions.width))
+AttributeError: 'Vehicle' object has no attribute 'dimensions'

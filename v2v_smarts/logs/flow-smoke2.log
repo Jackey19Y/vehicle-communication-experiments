@@ -1,0 +1,20 @@
+<All keys matched successfully>
+parameters 14274384
+Traceback (most recent call last):
+  File "/Users/dukangshao/Documents/车辆通信实验/v2v_smarts/flow/adapter.py", line 55, in <module>
+    path=plan(model,26.,18.,[(26-1.8*i,18,41.68-bv*.1*i,bv,1.47,3.68) for i in range(20,-1,-1)],42)
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+  File "/Users/dukangshao/Documents/车辆通信实验/v2v_smarts/flow/adapter.py", line 47, in plan
+    pred=model(sample,mode='inference',use_cfg=True,cfg_weight=1.)[0,0]
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/Users/dukangshao/Documents/车辆通信实验/v2v_smarts/flow/upstream/flow_planner/model/flow_planner_model/flow_planner.py", line 119, in forward
+    return self.forward_inference(data, params['use_cfg'], params['cfg_weight'])
+  File "/Users/dukangshao/Documents/车辆通信实验/v2v_smarts/flow/upstream/flow_planner/model/flow_planner_model/flow_planner.py", line 172, in forward_inference
+    cfg_flags = torch.cat([torch.ones((B,), device=self.device), torch.zeros((B,), device=self.device)], dim=0).to(torch.int32)
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/site-packages/torch/cuda/__init__.py", line 403, in _lazy_init
+    raise AssertionError("Torch not compiled with CUDA enabled")
+AssertionError: Torch not compiled with CUDA enabled

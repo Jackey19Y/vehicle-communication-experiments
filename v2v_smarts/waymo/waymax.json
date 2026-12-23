@@ -1,0 +1,1017 @@
+{
+  "sha": "a64dfec9be8576b60d9cecc94f406d9812d4a7d0",
+  "url": "https://api.github.com/repos/waymo-research/waymax/git/trees/a64dfec9be8576b60d9cecc94f406d9812d4a7d0",
+  "tree": [
+    {
+      "path": "CHANGELOG.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0ffe9e5d83846deded00c24dda69c0dae4545fa7",
+      "size": 48,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/0ffe9e5d83846deded00c24dda69c0dae4545fa7"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "37ae0a447173aa160503302b2a55d10b7bc10eee",
+      "size": 1129,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/37ae0a447173aa160503302b2a55d10b7bc10eee"
+    },
+    {
+      "path": "LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "55e1d36823e29cc6fb99a14991c53564616b15da",
+      "size": 11054,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/55e1d36823e29cc6fb99a14991c53564616b15da"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "71e6eb0c0292bf78c75e4ad34fbe5584f7087119",
+      "size": 6920,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/71e6eb0c0292bf78c75e4ad34fbe5584f7087119"
+    },
+    {
+      "path": "docs",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c51412ea1b124cc306e6345c5c12c30db1b556cc",
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/trees/c51412ea1b124cc306e6345c5c12c30db1b556cc"
+    },
+    {
+      "path": "docs/conf.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a9d01df438f135110561bbf119ceabaa39af6e43",
+      "size": 2170,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/a9d01df438f135110561bbf119ceabaa39af6e43"
+    },
+    {
+      "path": "docs/getting_started.rst",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "322975bbeab7240a60c08121f62aea3e40bad7a9",
+      "size": 281,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/322975bbeab7240a60c08121f62aea3e40bad7a9"
+    },
+    {
+      "path": "docs/index.rst",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2da929310b08b046516f74003bbb3926a5186b70",
+      "size": 1508,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/2da929310b08b046516f74003bbb3926a5186b70"
+    },
+    {
+      "path": "docs/notebooks",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9e7c1d5f778de300ab1538dec52dcb8d52435381",
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/trees/9e7c1d5f778de300ab1538dec52dcb8d52435381"
+    },
+    {
+      "path": "docs/notebooks/data_demo.ipynb",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1bcfb35e0dc9f25c1e3701c508895d459ec3efa5",
+      "size": 4076,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/1bcfb35e0dc9f25c1e3701c508895d459ec3efa5"
+    },
+    {
+      "path": "docs/notebooks/datatypes_demo.ipynb",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bb084ec43e426130dd68d36e0bfbfeacb5620088",
+      "size": 11570,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/bb084ec43e426130dd68d36e0bfbfeacb5620088"
+    },
+    {
+      "path": "docs/notebooks/multi_actors_demo.ipynb",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4a65f2d67f17856a3d88f15729d8495db933a7ae",
+      "size": 9408,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/4a65f2d67f17856a3d88f15729d8495db933a7ae"
+    },
+    {
+      "path": "docs/notebooks/sdc_paths_demo.ipynb",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3cb1621ee08996d8f4965a153288e1f2d916d06a",
+      "size": 3819060,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/3cb1621ee08996d8f4965a153288e1f2d916d06a"
+    },
+    {
+      "path": "docs/notebooks/wosac_submission_via_waymax.ipynb",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "694b30d7c833b103da4a3a4546f1bd6f8a8709d5",
+      "size": 16977,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/694b30d7c833b103da4a3a4546f1bd6f8a8709d5"
+    },
+    {
+      "path": "docs/requirements.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "61948562bf8312e862a6346657a9c35fcaed9763",
+      "size": 362,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/61948562bf8312e862a6346657a9c35fcaed9763"
+    },
+    {
+      "path": "setup.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "951ebc273fb36165c4037f34f9b34381d9014855",
+      "size": 1605,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/951ebc273fb36165c4037f34f9b34381d9014855"
+    },
+    {
+      "path": "waymax",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "6d7ae49a266e47f9d3d2e0342175f2b2f4faf20d",
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/trees/6d7ae49a266e47f9d3d2e0342175f2b2f4faf20d"
+    },
+    {
+      "path": "waymax/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5b2313cf76bbc9d4292be4d6b9aab243f25b273e",
+      "size": 624,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/5b2313cf76bbc9d4292be4d6b9aab243f25b273e"
+    },
+    {
+      "path": "waymax/agents",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "4834c8b90bbcc69b0963b916287aefed56c61524",
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/trees/4834c8b90bbcc69b0963b916287aefed56c61524"
+    },
+    {
+      "path": "waymax/agents/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f5ae6e91245488b57de3d7ea70b476709fd3c021",
+      "size": 1335,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/f5ae6e91245488b57de3d7ea70b476709fd3c021"
+    },
+    {
+      "path": "waymax/agents/actor_core.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8e74f6dfa950e2dfd3e67f54f5e3b68928343189",
+      "size": 6412,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/8e74f6dfa950e2dfd3e67f54f5e3b68928343189"
+    },
+    {
+      "path": "waymax/agents/actor_core_test.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cd7a7023fa42815cab6f8515eb409d866fcf9844",
+      "size": 3827,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/cd7a7023fa42815cab6f8515eb409d866fcf9844"
+    },
+    {
+      "path": "waymax/agents/agent_builder.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d9e8a6fc3fee254badbf98b46fcf2a41de52a33c",
+      "size": 1728,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/d9e8a6fc3fee254badbf98b46fcf2a41de52a33c"
+    },
+    {
+      "path": "waymax/agents/constant_speed.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "05540154b8136b8e4ad0d06ad8faad5a655beae2",
+      "size": 4393,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/05540154b8136b8e4ad0d06ad8faad5a655beae2"
+    },
+    {
+      "path": "waymax/agents/constant_speed_test.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "325e2510652c32b276da29be6a8bac4800375606",
+      "size": 2203,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/325e2510652c32b276da29be6a8bac4800375606"
+    },
+    {
+      "path": "waymax/agents/expert.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a22c24b989cc6411f18afee181c3774f8c5cf9e0",
+      "size": 3856,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/a22c24b989cc6411f18afee181c3774f8c5cf9e0"
+    },
+    {
+      "path": "waymax/agents/expert_test.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "39dafe499e71df46e1e9191d1570428727e14c99",
+      "size": 5650,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/39dafe499e71df46e1e9191d1570428727e14c99"
+    },
+    {
+      "path": "waymax/agents/sim_agent.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b9eb3ce3605250695de283bc0897112f96df735",
+      "size": 3906,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/1b9eb3ce3605250695de283bc0897112f96df735"
+    },
+    {
+      "path": "waymax/agents/sim_agent_test.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ca2b93fb64a2006b8a8f4dc1591cc50a074477ee",
+      "size": 1517,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/ca2b93fb64a2006b8a8f4dc1591cc50a074477ee"
+    },
+    {
+      "path": "waymax/agents/waypoint_following_agent.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8679556e141bf6ee110b2c04eacfde210252e235",
+      "size": 23532,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/8679556e141bf6ee110b2c04eacfde210252e235"
+    },
+    {
+      "path": "waymax/agents/waypoint_following_agent_test.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6144ba38b29614ff81c5b4abee34c1c9d9452529",
+      "size": 14491,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/6144ba38b29614ff81c5b4abee34c1c9d9452529"
+    },
+    {
+      "path": "waymax/config.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ed3596e2dee140675a5302b1e5443c8cdd4a2d14",
+      "size": 13239,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/ed3596e2dee140675a5302b1e5443c8cdd4a2d14"
+    },
+    {
+      "path": "waymax/dataloader",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e8b066127aed74f6cda6013342691e197ff1d5c5",
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/trees/e8b066127aed74f6cda6013342691e197ff1d5c5"
+    },
+    {
+      "path": "waymax/dataloader/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "59bc07b6ed8c26549290c13fe31355aef776b3c7",
+      "size": 1525,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/59bc07b6ed8c26549290c13fe31355aef776b3c7"
+    },
+    {
+      "path": "waymax/dataloader/dataloader_utils.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6ef2c805cfbbf64ab30058f400db6e7af48d055c",
+      "size": 8120,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/6ef2c805cfbbf64ab30058f400db6e7af48d055c"
+    },
+    {
+      "path": "waymax/dataloader/dataloader_utils_test.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0cc6bcd2fa8dbd9c08f437f4710b86a3ac512873",
+      "size": 4498,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/0cc6bcd2fa8dbd9c08f437f4710b86a3ac512873"
+    },
+    {
+      "path": "waymax/dataloader/testdata",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "1478d4b1ccaaa3b44d9cd0d12ee518f9de7e2d4f",
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/trees/1478d4b1ccaaa3b44d9cd0d12ee518f9de7e2d4f"
+    },
+    {
+      "path": "waymax/dataloader/testdata/tfrecord_with_routes",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7a44e7f675150561d1560c1f504628e45cbd29c7",
+      "size": 40073764,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/7a44e7f675150561d1560c1f504628e45cbd29c7"
+    },
+    {
+      "path": "waymax/dataloader/womd_dataloader.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e85129487f25a0c6d6fbefccee626c5891ad56c1",
+      "size": 3361,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/e85129487f25a0c6d6fbefccee626c5891ad56c1"
+    },
+    {
+      "path": "waymax/dataloader/womd_dataloader_test.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "415f8899fcf5c6dd50ac8e2039b8d32ef2500ed7",
+      "size": 3578,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/415f8899fcf5c6dd50ac8e2039b8d32ef2500ed7"
+    },
+    {
+      "path": "waymax/dataloader/womd_factories.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6e9fdd50d4fe7489650353f340f6c8bc927362ee",
+      "size": 10755,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/6e9fdd50d4fe7489650353f340f6c8bc927362ee"
+    },
+    {
+      "path": "waymax/dataloader/womd_factories_internal.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5b2313cf76bbc9d4292be4d6b9aab243f25b273e",
+      "size": 624,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/5b2313cf76bbc9d4292be4d6b9aab243f25b273e"
+    },
+    {
+      "path": "waymax/dataloader/womd_factories_test.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "190ce23863c94d585eefd4a77c00ca2449291fa5",
+      "size": 9495,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/190ce23863c94d585eefd4a77c00ca2449291fa5"
+    },
+    {
+      "path": "waymax/dataloader/womd_utils.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7360eb95195532943b208d66884e0f55c53b8823",
+      "size": 21556,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/7360eb95195532943b208d66884e0f55c53b8823"
+    },
+    {
+      "path": "waymax/datatypes",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b8347a4b10a652ef00407a33bdb465e77158f610",
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/trees/b8347a4b10a652ef00407a33bdb465e77158f610"
+    },
+    {
+      "path": "waymax/datatypes/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f35a33d3cfcc01230c66eee6395d37e8631da338",
+      "size": 2812,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/f35a33d3cfcc01230c66eee6395d37e8631da338"
+    },
+    {
+      "path": "waymax/datatypes/action.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9428d53e9d53617680acd40714a2682b5c56907f",
+      "size": 3646,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/9428d53e9d53617680acd40714a2682b5c56907f"
+    },
+    {
+      "path": "waymax/datatypes/array.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "47490ee06566206dd76f0a27d8852511a4116a8e",
+      "size": 2352,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/47490ee06566206dd76f0a27d8852511a4116a8e"
+    },
+    {
+      "path": "waymax/datatypes/array_test.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e4a4d97965cf45fb6a93afe68bef7efa585c3522",
+      "size": 3636,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/e4a4d97965cf45fb6a93afe68bef7efa585c3522"
+    },
+    {
+      "path": "waymax/datatypes/constant.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6b55c14cbe51733004ace19d606ea79a0c63d89c",
+      "size": 783,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/6b55c14cbe51733004ace19d606ea79a0c63d89c"
+    },
+    {
+      "path": "waymax/datatypes/object_state.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bf077a72b275c9bf13a4c8b768ef29bfd4150683",
+      "size": 9756,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/bf077a72b275c9bf13a4c8b768ef29bfd4150683"
+    },
+    {
+      "path": "waymax/datatypes/object_state_test.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "747b4864806dc6eff5416f3344a588f1291da710",
+      "size": 14897,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/747b4864806dc6eff5416f3344a588f1291da710"
+    },
+    {
+      "path": "waymax/datatypes/observation.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8836305bf1eef122ac7a7c2058c775e1ebf26334",
+      "size": 23305,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/8836305bf1eef122ac7a7c2058c775e1ebf26334"
+    },
+    {
+      "path": "waymax/datatypes/observation_test.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8e3c328cd4aad8aa4987a941dbf51e9fa737da86",
+      "size": 12389,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/8e3c328cd4aad8aa4987a941dbf51e9fa737da86"
+    },
+    {
+      "path": "waymax/datatypes/operations.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dc57cd786c288828da91ff80e8595982667d3158",
+      "size": 9653,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/dc57cd786c288828da91ff80e8595982667d3158"
+    },
+    {
+      "path": "waymax/datatypes/operations_test.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f5b927c412e3673f6cd42a5471e5c3680de157db",
+      "size": 6188,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/f5b927c412e3673f6cd42a5471e5c3680de157db"
+    },
+    {
+      "path": "waymax/datatypes/roadgraph.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5a2422387267c726f0da14d4ed6f7c527313aaa3",
+      "size": 7472,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/5a2422387267c726f0da14d4ed6f7c527313aaa3"
+    },
+    {
+      "path": "waymax/datatypes/roadgraph_test.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6c8b839e8c68d78273c08be281b87952ea1aef09",
+      "size": 7475,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/6c8b839e8c68d78273c08be281b87952ea1aef09"
+    },
+    {
+      "path": "waymax/datatypes/route.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "31ac3223e641764c781a3afe828dcf146f935a48",
+      "size": 3560,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/31ac3223e641764c781a3afe828dcf146f935a48"
+    },
+    {
+      "path": "waymax/datatypes/route_test.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d3e2427e566e2a904d666dfe7de232d0aa6af57b",
+      "size": 3460,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/d3e2427e566e2a904d666dfe7de232d0aa6af57b"
+    },
+    {
+      "path": "waymax/datatypes/simulator_state.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "568b3ce10415cee6ff3705a55c9b27e9c3a587a8",
+      "size": 6024,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/568b3ce10415cee6ff3705a55c9b27e9c3a587a8"
+    },
+    {
+      "path": "waymax/datatypes/simulator_state_test.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4d41acc2b4b48c1468aab54b77982419cbc05148",
+      "size": 1845,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/4d41acc2b4b48c1468aab54b77982419cbc05148"
+    },
+    {
+      "path": "waymax/datatypes/traffic_lights.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d0b4d14e7a17fea2723bea1bb50d8efaedaf885b",
+      "size": 3114,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/d0b4d14e7a17fea2723bea1bb50d8efaedaf885b"
+    },
+    {
+      "path": "waymax/datatypes/traffic_lights_test.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f97a0a95243a3ae95a09bc8f2d9b59e440aa9151",
+      "size": 3074,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/f97a0a95243a3ae95a09bc8f2d9b59e440aa9151"
+    },
+    {
+      "path": "waymax/dynamics",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9bee65ea677cffb01c9b01edaaeb9c3029e661f2",
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/trees/9bee65ea677cffb01c9b01edaaeb9c3029e661f2"
+    },
+    {
+      "path": "waymax/dynamics/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a0560853caf86e20b468a53f8ba216ba5e627cc0",
+      "size": 1386,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/a0560853caf86e20b468a53f8ba216ba5e627cc0"
+    },
+    {
+      "path": "waymax/dynamics/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "55fc9b067eb5691782ce366d9bc40d02c0417a6f",
+      "size": 1066,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/55fc9b067eb5691782ce366d9bc40d02c0417a6f"
+    },
+    {
+      "path": "waymax/dynamics/abstract_dynamics.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bb1592704375e5a9f7d26bee7d2620ae790fdb94",
+      "size": 10362,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/bb1592704375e5a9f7d26bee7d2620ae790fdb94"
+    },
+    {
+      "path": "waymax/dynamics/abstract_dynamics_test.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d3ad31a4153bbc6600d29c8fed7e53d4b5df9e22",
+      "size": 13178,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/d3ad31a4153bbc6600d29c8fed7e53d4b5df9e22"
+    },
+    {
+      "path": "waymax/dynamics/bicycle_model.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "347c1439b88ccf90094996dea56241e1928c13c2",
+      "size": 10058,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/347c1439b88ccf90094996dea56241e1928c13c2"
+    },
+    {
+      "path": "waymax/dynamics/bicycle_model_test.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e42c65cf958dcc638f1219228e68bc1568327618",
+      "size": 13639,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/e42c65cf958dcc638f1219228e68bc1568327618"
+    },
+    {
+      "path": "waymax/dynamics/delta.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b70a80b51586b2aafa74391328c2ec37b48c419f",
+      "size": 8066,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/b70a80b51586b2aafa74391328c2ec37b48c419f"
+    },
+    {
+      "path": "waymax/dynamics/delta_test.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7050493c41a1f4e8cf3fca354461ae5ab37b2f1d",
+      "size": 6854,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/7050493c41a1f4e8cf3fca354461ae5ab37b2f1d"
+    },
+    {
+      "path": "waymax/dynamics/discretizer.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b7e7add40ead7ee8057e116d03c013a27601f28f",
+      "size": 11072,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/b7e7add40ead7ee8057e116d03c013a27601f28f"
+    },
+    {
+      "path": "waymax/dynamics/discretizer_test.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5e83a6c23ce63959ca96e892bd2f9247e8b0d0ce",
+      "size": 8439,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/5e83a6c23ce63959ca96e892bd2f9247e8b0d0ce"
+    },
+    {
+      "path": "waymax/dynamics/state_dynamics.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b399691ee6d5a45e932652a716b1acca9a0bb05d",
+      "size": 3190,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/b399691ee6d5a45e932652a716b1acca9a0bb05d"
+    },
+    {
+      "path": "waymax/dynamics/state_dynamics_test.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "777effc0f96187125ce5a99cef56f88d967c9ca4",
+      "size": 5943,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/777effc0f96187125ce5a99cef56f88d967c9ca4"
+    },
+    {
+      "path": "waymax/env",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5b1171d28a689a6f4c6f2e5fd01d12da2dba0045",
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/trees/5b1171d28a689a6f4c6f2e5fd01d12da2dba0045"
+    },
+    {
+      "path": "waymax/env/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "67c166c1ef388109149397e082d8aafb8d097d2e",
+      "size": 1608,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/67c166c1ef388109149397e082d8aafb8d097d2e"
+    },
+    {
+      "path": "waymax/env/abstract_environment.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b98c8479767d62841960e2176fe47cb0b18a6672",
+      "size": 5149,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/b98c8479767d62841960e2176fe47cb0b18a6672"
+    },
+    {
+      "path": "waymax/env/abstract_environment_test.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f2059c10e06c5e9609ea756404acd0670174c234",
+      "size": 3590,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/f2059c10e06c5e9609ea756404acd0670174c234"
+    },
+    {
+      "path": "waymax/env/base_environment.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a6c7424ab039e7f64f949e325544009e78378d0b",
+      "size": 8042,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/a6c7424ab039e7f64f949e325544009e78378d0b"
+    },
+    {
+      "path": "waymax/env/base_environment_test.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5c40e5850ac6217859715d797a36efa64db9802a",
+      "size": 7557,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/5c40e5850ac6217859715d797a36efa64db9802a"
+    },
+    {
+      "path": "waymax/env/errors.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "93fa32581dbc53118e7139075ddae027121a331a",
+      "size": 911,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/93fa32581dbc53118e7139075ddae027121a331a"
+    },
+    {
+      "path": "waymax/env/planning_agent_environment.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d547a30f5d375dfad6b640e944da5b52390f5e81",
+      "size": 19192,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/d547a30f5d375dfad6b640e944da5b52390f5e81"
+    },
+    {
+      "path": "waymax/env/planning_agent_environment_test.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cd2233fd4609666ae87a44ebc7f091a6e86c20f6",
+      "size": 8916,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/cd2233fd4609666ae87a44ebc7f091a6e86c20f6"
+    },
+    {
+      "path": "waymax/env/rollout.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "913eae6a1088929c87f3fd73b507cb690f6ae97a",
+      "size": 8498,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/913eae6a1088929c87f3fd73b507cb690f6ae97a"
+    },
+    {
+      "path": "waymax/env/rollout_test.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "54b7c9dac086d1948a77fbde97c36686e913f996",
+      "size": 6955,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/54b7c9dac086d1948a77fbde97c36686e913f996"
+    },
+    {
+      "path": "waymax/env/typedefs.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "21032a9439d4d7154c0a3b1edcc6f68ad0c0efde",
+      "size": 1190,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/21032a9439d4d7154c0a3b1edcc6f68ad0c0efde"
+    },
+    {
+      "path": "waymax/env/wrappers",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5a260611cc5c8bbb15a48cb44f3ec03ec2476c2d",
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/trees/5a260611cc5c8bbb15a48cb44f3ec03ec2476c2d"
+    },
+    {
+      "path": "waymax/env/wrappers/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5b2313cf76bbc9d4292be4d6b9aab243f25b273e",
+      "size": 624,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/5b2313cf76bbc9d4292be4d6b9aab243f25b273e"
+    },
+    {
+      "path": "waymax/env/wrappers/brax_wrapper.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2b927394b0be2b1d147c35493a74a57008cee30a",
+      "size": 7447,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/2b927394b0be2b1d147c35493a74a57008cee30a"
+    },
+    {
+      "path": "waymax/env/wrappers/brax_wrapper_test.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a76978dbc329d57e83b8ee94ae787d0b09a8d37d",
+      "size": 3709,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/a76978dbc329d57e83b8ee94ae787d0b09a8d37d"
+    },
+    {
+      "path": "waymax/env/wrappers/dm_env_wrapper.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6c89bc16104a26b55d2c34180099322340d92346",
+      "size": 8517,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/6c89bc16104a26b55d2c34180099322340d92346"
+    },
+    {
+      "path": "waymax/env/wrappers/dm_env_wrapper_test.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f021f1a1532f9b066341afe3fe11b46e7f1b14e2",
+      "size": 7984,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/f021f1a1532f9b066341afe3fe11b46e7f1b14e2"
+    },
+    {
+      "path": "waymax/metrics",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "f73dea1b107430e6d604165ab294490e56fd3669",
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/trees/f73dea1b107430e6d604165ab294490e56fd3669"
+    },
+    {
+      "path": "waymax/metrics/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "86952e1897a4764fc7de205a1af804fbb6fe692e",
+      "size": 1254,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/86952e1897a4764fc7de205a1af804fbb6fe692e"
+    },
+    {
+      "path": "waymax/metrics/abstract_metric.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e79b581d1a5a917b6f5c1db781f79c682ccfe941",
+      "size": 1667,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/e79b581d1a5a917b6f5c1db781f79c682ccfe941"
+    },
+    {
+      "path": "waymax/metrics/abstract_metric_test.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "16e3e426ae7f90f5a99e298b47f0856025d9c6d5",
+      "size": 2405,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/16e3e426ae7f90f5a99e298b47f0856025d9c6d5"
+    },
+    {
+      "path": "waymax/metrics/comfort.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3f44771bea54fe50d4a894f46a412cd0349bc726",
+      "size": 4513,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/3f44771bea54fe50d4a894f46a412cd0349bc726"
+    },
+    {
+      "path": "waymax/metrics/comfort_test.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e9cb983cd4a2c0452f974f9c2b0351fac5cacb5b",
+      "size": 7493,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/e9cb983cd4a2c0452f974f9c2b0351fac5cacb5b"
+    },
+    {
+      "path": "waymax/metrics/imitation.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6671797fd0d04a271afa82e13026fe8d3975c385",
+      "size": 2764,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/6671797fd0d04a271afa82e13026fe8d3975c385"
+    },
+    {
+      "path": "waymax/metrics/imitation_test.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c1f4e1b53a31138ae5bbaaaba44fc9fafd68b7b8",
+      "size": 2069,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/c1f4e1b53a31138ae5bbaaaba44fc9fafd68b7b8"
+    },
+    {
+      "path": "waymax/metrics/metric_factory.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b6fb89abb708b5b9d2ca9d4aadec9bbff9d7bcaa",
+      "size": 2913,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/b6fb89abb708b5b9d2ca9d4aadec9bbff9d7bcaa"
+    },
+    {
+      "path": "waymax/metrics/metric_factory_test.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "77059a82ea123c902370ca093bdc9be87ac44622",
+      "size": 5328,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/77059a82ea123c902370ca093bdc9be87ac44622"
+    },
+    {
+      "path": "waymax/metrics/overlap.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aaf13358452816e1a051cf46cfa60c4c9fc1d661",
+      "size": 2485,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/aaf13358452816e1a051cf46cfa60c4c9fc1d661"
+    },
+    {
+      "path": "waymax/metrics/overlap_test.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "554c4a1131f82203d1b9add02e85704e7cd2d952",
+      "size": 2377,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/554c4a1131f82203d1b9add02e85704e7cd2d952"
+    },
+    {
+      "path": "waymax/metrics/roadgraph.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ea8a44cf62825085760fabc279e6c70e0b91d146",
+      "size": 9353,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/ea8a44cf62825085760fabc279e6c70e0b91d146"
+    },
+    {
+      "path": "waymax/metrics/roadgraph_test.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "33b573aa335c0c167cb3cabeffa44aab4e789754",
+      "size": 5306,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/33b573aa335c0c167cb3cabeffa44aab4e789754"
+    },
+    {
+      "path": "waymax/metrics/route.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "56f1e1ad3d0854c76d99409ecff7b9bb78d27230",
+      "size": 8764,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/56f1e1ad3d0854c76d99409ecff7b9bb78d27230"
+    },
+    {
+      "path": "waymax/metrics/route_test.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "36181282835187a422bab22bb6808fa76af1019c",
+      "size": 19808,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/36181282835187a422bab22bb6808fa76af1019c"
+    },
+    {
+      "path": "waymax/rewards",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e7322f5eb461fcc04eb900cfaa14b660b6cbe121",
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/trees/e7322f5eb461fcc04eb900cfaa14b660b6cbe121"
+    },
+    {
+      "path": "waymax/rewards/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cf45c6415ac90b0b466973d4311bfc14a106813d",
+      "size": 801,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/cf45c6415ac90b0b466973d4311bfc14a106813d"
+    },
+    {
+      "path": "waymax/rewards/abstract_reward_function.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ebe12d78646db9ef5bfc3c76e5fbc192a0a49a0d",
+      "size": 1513,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/ebe12d78646db9ef5bfc3c76e5fbc192a0a49a0d"
+    },
+    {
+      "path": "waymax/rewards/abstract_reward_function_test.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ab2e7b8e1327e6ec879787fbe76b154b058e922c",
+      "size": 1965,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/ab2e7b8e1327e6ec879787fbe76b154b058e922c"
+    },
+    {
+      "path": "waymax/rewards/linear_combination_reward.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2bf1d7e510fb20f9e29f2b7dd35c653d58abf807",
+      "size": 2951,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/2bf1d7e510fb20f9e29f2b7dd35c653d58abf807"
+    },
+    {
+      "path": "waymax/rewards/linear_combination_reward_test.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d74b71c37ed7f21a2c0bd11e639c02cd1609b591",
+      "size": 3935,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/d74b71c37ed7f21a2c0bd11e639c02cd1609b591"
+    },
+    {
+      "path": "waymax/utils",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "bc2b70767fdf57f0dd742f1b424f4857b19478a4",
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/trees/bc2b70767fdf57f0dd742f1b424f4857b19478a4"
+    },
+    {
+      "path": "waymax/utils/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5b2313cf76bbc9d4292be4d6b9aab243f25b273e",
+      "size": 624,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/5b2313cf76bbc9d4292be4d6b9aab243f25b273e"
+    },
+    {
+      "path": "waymax/utils/geometry.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "07da4fd8410f66f80cacf6bf9d0518d319e833bd",
+      "size": 11750,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/07da4fd8410f66f80cacf6bf9d0518d319e833bd"
+    },
+    {
+      "path": "waymax/utils/geometry_test.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "579198bec93c752fdba98b75bdddb086783e8973",
+      "size": 9098,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/579198bec93c752fdba98b75bdddb086783e8973"
+    },
+    {
+      "path": "waymax/utils/test_utils.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b0afdda608801fc6fde25328d6093295f452b042",
+      "size": 11943,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/b0afdda608801fc6fde25328d6093295f452b042"
+    },
+    {
+      "path": "waymax/visualization",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5ba614f6b706d2656ae2f779eec67046e407d292",
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/trees/5ba614f6b706d2656ae2f779eec67046e407d292"
+    },
+    {
+      "path": "waymax/visualization/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "12771e6241818ff95b19d4dcc7ed3c1ed335d13f",
+      "size": 1111,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/12771e6241818ff95b19d4dcc7ed3c1ed335d13f"
+    },
+    {
+      "path": "waymax/visualization/color.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d18bc4505c1d24a452d561bbebe79f3787d1f193",
+      "size": 2700,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/d18bc4505c1d24a452d561bbebe79f3787d1f193"
+    },
+    {
+      "path": "waymax/visualization/utils.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c3c36365899b5056855c52177f327bbdd6224a96",
+      "size": 5508,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/c3c36365899b5056855c52177f327bbdd6224a96"
+    },
+    {
+      "path": "waymax/visualization/viz.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "467b5738f91ed1de02c559c6694bc7701a712d0e",
+      "size": 16149,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/467b5738f91ed1de02c559c6694bc7701a712d0e"
+    },
+    {
+      "path": "waymax/visualization/viz_test.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "033f1cf55a32b87f2facb47130eb180aa3fc04e3",
+      "size": 2444,
+      "url": "https://api.github.com/repos/waymo-research/waymax/git/blobs/033f1cf55a32b87f2facb47130eb180aa3fc04e3"
+    }
+  ],
+  "truncated": false
+}

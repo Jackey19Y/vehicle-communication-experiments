@@ -1,0 +1,11 @@
+Verified direct background, crash poses, initial states, network outputs and controls.
+Verified midpoint background, crash poses, initial states, network outputs and controls.
+Verified direct_7 background, crash poses, initial states, network outputs and controls.
+Verified midpoint_7 background, crash poses, initial states, network outputs and controls.
+Verified direct_21 background, crash poses, initial states, network outputs and controls.
+Verified midpoint_21 background, crash poses, initial states, network outputs and controls.
+Verified direct_73 background, crash poses, initial states, network outputs and controls.
+Verified midpoint_73 background, crash poses, initial states, network outputs and controls.
+Verified direct_123 background, crash poses, initial states, network outputs and controls.
+Verified midpoint_123 background, crash poses, initial states, network outputs and controls.
+Verified both seed 42 reruns and 10 matched pairs. 700 new no-F3 trajectories and 210 baseline rerun trajectories.

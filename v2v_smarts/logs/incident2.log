@@ -1,0 +1,122 @@
+/Users/dukangshao/Documents/车辆通信实验/results_incident/20261220_234809
+/Users/dukangshao/Documents/车辆通信实验/results_incident/20261220_234810
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/multiprocessing/spawn.py", line 116, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/multiprocessing/spawn.py", line 125, in _main
+    prepare(preparation_data)
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/multiprocessing/spawn.py", line 236, in prepare
+    _fixup_main_from_path(data['init_main_from_path'])
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/multiprocessing/spawn.py", line 287, in _fixup_main_from_path
+    main_content = runpy.run_path(main_path,
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/runpy.py", line 288, in run_path
+    return _run_module_code(code, init_globals, run_name,
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/runpy.py", line 97, in _run_module_code
+    _run_code(code, mod_globals, init_globals,
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/runpy.py", line 87, in _run_code
+    exec(code, run_globals)
+  File "/Users/dukangshao/Documents/车辆通信实验/v2v_smarts/incident.py", line 91, in <module>
+    cases[k]=trial(gap,k)
+  File "/Users/dukangshao/Documents/车辆通信实验/v2v_smarts/incident.py", line 29, in trial
+    env=stack.enter_context(closing(gym.make('smarts.env:hiway-v1',scenarios=[str(scene)],agent_interfaces=api,
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/site-packages/gymnasium/envs/registration.py", line 802, in make
+    env = env_creator(**env_spec_kwargs)
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/site-packages/smarts/env/gymnasium/hiway_env_v1.py", line 150, in __init__
+    self._scenarios_iterator = Scenario.scenario_variations(
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/site-packages/smarts/core/scenario.py", line 197, in scenario_variations
+    scenario_roots = Scenario.get_scenario_list(scenarios_or_scenarios_dirs)
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/site-packages/smarts/core/scenario.py", line 172, in get_scenario_list
+    if Scenario.is_valid_scenario(root):
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/site-packages/smarts/core/scenario.py", line 888, in is_valid_scenario
+    road_map, _ = Scenario.build_map(scenario_root)
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/site-packages/smarts/core/scenario.py", line 476, in build_map
+    return map_spec.builder_fn(map_spec)
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/site-packages/smarts/core/default_map_builder.py", line 172, in get_road_map
+    road_map = map_class.from_spec(map_spec)
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/site-packages/smarts/core/sumo_road_network.py", line 219, in from_spec
+    junction_check_proc.start()
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/multiprocessing/process.py", line 121, in start
+    self._popen = self._Popen(self)
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/multiprocessing/context.py", line 224, in _Popen
+    return _default_context.get_context().Process._Popen(process_obj)
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/multiprocessing/context.py", line 284, in _Popen
+    return Popen(process_obj)
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/multiprocessing/popen_spawn_posix.py", line 32, in __init__
+    super().__init__(process_obj)
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/multiprocessing/popen_fork.py", line 19, in __init__
+    self._launch(process_obj)
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/multiprocessing/popen_spawn_posix.py", line 42, in _launch
+    prep_data = spawn.get_preparation_data(process_obj._name)
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/multiprocessing/spawn.py", line 154, in get_preparation_data
+    _check_not_importing_main()
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/multiprocessing/spawn.py", line 134, in _check_not_importing_main
+    raise RuntimeError('''
+RuntimeError: 
+        An attempt has been made to start a new process before the
+        current process has finished its bootstrapping phase.
+
+        This probably means that you are not using fork to start your
+        child processes and you have forgotten to use the proper idiom
+        in the main module:
+
+            if __name__ == '__main__':
+                freeze_support()
+                ...
+
+        The "freeze_support()" line can be omitted if the program
+        is not going to be frozen to produce an executable.
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/multiprocessing/spawn.py", line 116, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/multiprocessing/spawn.py", line 125, in _main
+    prepare(preparation_data)
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/multiprocessing/spawn.py", line 236, in prepare
+    _fixup_main_from_path(data['init_main_from_path'])
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/multiprocessing/spawn.py", line 287, in _fixup_main_from_path
+    main_content = runpy.run_path(main_path,
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/runpy.py", line 288, in run_path
+    return _run_module_code(code, init_globals, run_name,
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/runpy.py", line 97, in _run_module_code
+    _run_code(code, mod_globals, init_globals,
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/runpy.py", line 87, in _run_code
+    exec(code, run_globals)
+  File "/Users/dukangshao/Documents/车辆通信实验/v2v_smarts/incident.py", line 10, in <module>
+    out.mkdir(parents=True)
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/pathlib.py", line 1251, in mkdir
+    self._accessor.mkdir(self, mode)
+FileExistsError: [Errno 17] File exists: '/Users/dukangshao/Documents/车辆通信实验/results_incident/20261220_234810'
+18 off {'A': 'A', 'B': 'B', 'C': 'C', 'D': 'D', 'E': 'E', 'L': 'L', 'R': 'R'} {'chassis': ['BoxChassis', 'BoxChassis', 'BoxChassis', 'BoxChassis', 'BoxChassis', 'BoxChassis', 'BoxChassis'], 'sumo_process': True, 'sumo_version': [(22, 'SUMO 1.29.0')], 'providers': ['AgentPhysicsProvider', 'DirectControlProvider', 'MotionPlannerProvider', 'TrajectoryInterpolationProvider', 'SumoTrafficSimulation', 'LocalTrafficProvider', 'TrafficHistoryProvider', 'SignalProvider'], 'traffic': ['SumoTrafficSimulation', 'LocalTrafficProvider', 'TrafficHistoryProvider'], 'road_map': 'SumoRoadNetwork'}
+/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/site-packages/smarts/core/utils/sumo_utils.py:445: UserWarning: Use of deprecated parameter lane in function moveToXY, use laneIndex instead.
+  return method(*args, **kwargs)
+ERROR:SMARTS:Simulation crashed with exception. Attempting to cleanly shutdown.
+ERROR:SMARTS:object of type 'float' has no len()
+Traceback (most recent call last):
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/site-packages/smarts/core/smarts.py", line 273, in step
+    return self._step(agent_actions, time_delta_since_last_step)
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/site-packages/smarts/core/smarts.py", line 332, in _step
+    provider_state = self._step_providers(all_agent_actions)
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/site-packages/smarts/core/smarts.py", line 1398, in _step_providers
+    provider.perform_agent_actions(agent_actions)
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/site-packages/smarts/core/agents_provider.py", line 150, in perform_agent_actions
+    if action is None or len(action) == 0:
+TypeError: object of type 'float' has no len()
+Traceback (most recent call last):
+  File "/Users/dukangshao/Documents/车辆通信实验/v2v_smarts/incident.py", line 91, in <module>
+    cases[k]=trial(gap,k)
+  File "/Users/dukangshao/Documents/车辆通信实验/v2v_smarts/incident.py", line 74, in trial
+    obs,_,done,trunc,_=env.step(actions)
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/site-packages/gymnasium/wrappers/order_enforcing.py", line 56, in step
+    return self.env.step(action)
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/site-packages/smarts/env/gymnasium/hiway_env_v1.py", line 256, in step
+    observations, rewards, dones, extras = self._smarts.step(formatted_action)
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/site-packages/smarts/core/smarts.py", line 273, in step
+    return self._step(agent_actions, time_delta_since_last_step)
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/site-packages/smarts/core/smarts.py", line 332, in _step
+    provider_state = self._step_providers(all_agent_actions)
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/site-packages/smarts/core/smarts.py", line 1398, in _step_providers
+    provider.perform_agent_actions(agent_actions)
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/site-packages/smarts/core/agents_provider.py", line 150, in perform_agent_actions
+    if action is None or len(action) == 0:
+TypeError: object of type 'float' has no len()

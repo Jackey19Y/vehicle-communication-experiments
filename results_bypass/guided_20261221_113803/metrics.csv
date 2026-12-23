@@ -1,0 +1,4 @@
+case,role,contact_s,contact_v,direction,shift_s,clear_s,min_DE_m,min_other_m,nearest,at_s,offroad,stop_s,end_speed,guided_plans,brake_seconds
+queue,F1,,,right,4.55,7.2,1.744,3.086,history-vehicle-1674,4.9,0,,11.717,29,0.05
+queue,F2,,,right,5.65,,1.878,1.055,history-vehicle-1674,2.05,0,,10.587,23,1.75
+queue,F3,,,same,,8.3,1.862,3.827,F1,4.75,0,,10.129,0,1.75

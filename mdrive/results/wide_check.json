@@ -1,0 +1,15 @@
+{
+  "containment_checks": 1245,
+  "original_paths": 9,
+  "old_D_lower_at_d15_both_negative": 3.183124528157176,
+  "old_gap_upper_m_at_d55_both_positive": 0.19085564300070335,
+  "switch_gap_upper_m_at_d55_both_positive": 0.22234328096634348,
+  "history_pair": [
+    3700000,
+    1300000,
+    4388500,
+    1500000
+  ],
+  "D_upper_with_sd_1_5_s": 2.9258994961260303,
+  "D_lower_at_d15_both_negative_with_sd_0_2_s": 3.085879894003642
+}

@@ -1,0 +1,25 @@
+{
+  "assets": {
+    "hashes": {
+      "bosch.ckpt": "ok",
+      "cluster_frame_5_2048.pkl": "missing",
+      "map_traj_token5.pkl": "missing"
+    },
+    "decoder": false,
+    "modules": {
+      "nuplan": false,
+      "torch": false,
+      "torch_geometric": false,
+      "torch_cluster": false,
+      "easydict": false
+    },
+    "maps_index": false,
+    "gpkg_count": 0,
+    "mini_logs": 0
+  },
+  "source": "results/smart.json",
+  "cached_first_max_error": 8.326672684688674e-17,
+  "fixed_law_replays": 80,
+  "decoder_8_step_aa": "not_run",
+  "np0_passed": false
+}

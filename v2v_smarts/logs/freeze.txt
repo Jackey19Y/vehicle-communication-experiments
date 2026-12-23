@@ -1,0 +1,43 @@
+attrs==26.1.0
+Automat==25.4.16
+click==8.1.8
+cloudpickle==3.1.3
+constantly==23.10.4
+contourpy==1.3.0
+cycler==0.12.1
+eclipse-sumo==1.29.0
+Farama-Notifications==0.0.6
+fonttools==4.60.2
+future==1.0.0
+gymnasium==0.29.1
+hyperlink==21.0.0
+idna==3.20
+importlib_metadata==8.7.1
+importlib_resources==6.5.2
+Incremental==24.11.0
+kiwisolver==1.4.7
+matplotlib==3.9.4
+numpy @ file:///Users/runner/miniforge3/conda-bld/numpy_1707225689808/work/dist/numpy-1.26.4-cp39-cp39-macosx_11_0_arm64.whl#sha256=989042d872faf31c0434bd99fec5ec09b5c5d9a0b8125edd0ae869c5d8851048
+packaging==26.3
+pillow==11.3.0
+psutil==7.2.2
+pybullet @ file:///Users/runner/miniforge3/conda-bld/bullet_1747514855015/work
+pyparsing==3.3.4
+python-dateutil==3.0.0
+PyYAML==6.0.3
+rtree==1.4.1
+scipy==1.13.1
+shapely==2.0.7
+six==1.17.0
+smarts @ file:///Users/dukangshao/Documents/%E8%BD%A6%E8%BE%86%E9%80%9A%E4%BF%A1%E5%AE%9E%E9%AA%8C/.work/smarts.C9SfRU
+sumo-data==1.29.0
+tableprint==0.9.1
+tomli==2.5.0
+trimesh==4.12.2
+Twisted==26.4.0
+typing_extensions==4.16.0
+tzdata==2026.6
+wcwidth==0.9.6
+yattag==1.16.1
+zipp==3.23.1
+zope.interface==8.0.1

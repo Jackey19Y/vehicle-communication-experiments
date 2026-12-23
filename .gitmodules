@@ -1,0 +1,9 @@
+[submodule "SMARTS"]
+	path = SMARTS
+	url = https://github.com/huawei-noah/SMARTS.git
+[submodule "Flow-Planner"]
+	path = v2v_smarts/flow/upstream
+	url = https://github.com/DiffusionAD/Flow-Planner.git
+[submodule "SMART"]
+	path = study/SMART-42e658542b03dd14e1c36c63e214994e4b8c7b36
+	url = https://github.com/rainmaker22/SMART.git

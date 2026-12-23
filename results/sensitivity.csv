@@ -1,0 +1,9 @@
+﻿case,seed,local_s,B_delay_s,C_delay_s,B_source,C_source,C_first_rx_s,AB_min_m,BC_min_m,attempts,datagrams,expired
+off,42,0.25,0.25,0.5,local,local,,13.5,13.5,0,0,0
+relay,42,0.25,0.25,0.35,local,V2V,0.1,13.5,16.2,10,10,0
+off,42,0.4,0.4,0.8,local,local,,10.8,10.8,0,0,0
+relay,42,0.4,0.3,0.35,V2V,V2V,0.1,12.6,17.1,10,10,0
+off,42,0.6,0.6,1.2,local,local,,7.2,7.2,0,0,0
+relay,42,0.6,0.3,0.35,V2V,V2V,0.1,12.6,17.1,10,10,0
+off,42,0.8,0.8,1.6,local,local,,3.6,3.6,0,0,0
+relay,42,0.8,0.3,0.35,V2V,V2V,0.1,12.6,17.1,10,10,0

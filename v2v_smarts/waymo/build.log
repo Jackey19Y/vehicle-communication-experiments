@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/Users/dukangshao/Documents/车辆通信实验/v2v_smarts/waymo/intervene.py", line 10, in <module>
+    gen_scenario(t.Scenario(map_spec=t.MapSpec(source=src+'#'+sid,lanepoint_spacing=1.),
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/site-packages/smarts/sstudio/genscenario.py", line 224, in gen_scenario
+    road_map, _ = map_spec.builder_fn(map_spec)
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/site-packages/smarts/core/default_map_builder.py", line 172, in get_road_map
+    road_map = map_class.from_spec(map_spec)
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/site-packages/smarts/core/waymo_map.py", line 908, in from_spec
+    return cls(map_spec, waymo_scenario)
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/site-packages/smarts/core/waymo_map.py", line 99, in __init__
+    self._load_from_scenario(waymo_scenario)
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/site-packages/smarts/core/waymo_map.py", line 793, in _load_from_scenario
+    raise WaymoDatasetError(
+smarts.waymo.exceptions.WaymoDatasetError: [637f20cafde22ff8] Feature 529 only has a single point in its polyline, which is not currently supported by SMARTS.

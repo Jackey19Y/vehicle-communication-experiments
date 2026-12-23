@@ -1,0 +1,39 @@
+{
+  "reference": {
+    "flow": 35,
+    "smart": 0,
+    "end_speed_mps": 0.0118540399954455,
+    "min_crosswalk_gap_m": 15.898996815784027,
+    "min_ego_gap_m": {
+      "2313": 17.6446141719748,
+      "2320": 18.317910484199952,
+      "2401": 18.386633621419662
+    },
+    "ego_contact_frames": 0,
+    "offroad_frames": 0,
+    "vru_overlap_frames_after_2s": {
+      "2313-2320": 140,
+      "2313-2401": 0,
+      "2320-2401": 4
+    }
+  },
+  "joint": {
+    "flow": 35,
+    "smart": 14,
+    "end_speed_mps": 0.022333122571611755,
+    "min_crosswalk_gap_m": 16.040417274403673,
+    "min_ego_gap_m": {
+      "2313": 17.556331223002307,
+      "2320": 19.06421917501118,
+      "2401": 18.88799678311821
+    },
+    "ego_contact_frames": 0,
+    "offroad_frames": 0,
+    "vru_overlap_frames_after_2s": {
+      "2313-2320": 20,
+      "2313-2401": 0,
+      "2320-2401": 39
+    }
+  },
+  "route_449_red_plans": 30
+}

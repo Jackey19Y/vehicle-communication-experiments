@@ -1,0 +1,30 @@
+{
+  "50": {
+    "approx_x_speed_mps": 22.519625000000005,
+    "mean_speed_div3_6": 22.553526677667765,
+    "endpoint_speed_change_mps": -0.9798055555555546,
+    "last_two_seconds_change_mps": -0.33730555555555397,
+    "proxy_at_1556": -1.25421,
+    "proxy_at_1606": -1.39758
+  },
+  "54": {
+    "approx_x_speed_mps": 18.874425000000002,
+    "mean_speed_div3_6": 18.858286853685367,
+    "endpoint_speed_change_mps": 2.1943055555555566,
+    "last_two_seconds_change_mps": 0.9190000000000016,
+    "proxy_at_1556": 1.99642,
+    "proxy_at_1606": -0.04321
+  },
+  "56": {
+    "approx_x_speed_mps": 21.9413,
+    "mean_speed_div3_6": 21.93955830583058,
+    "endpoint_speed_change_mps": -0.890305555555556,
+    "last_two_seconds_change_mps": -0.6373888888888896,
+    "proxy_at_1556": -1.10277,
+    "proxy_at_1606": -1.22013
+  },
+  "center_offsets_1556_m": {
+    "50": 26.638000000000005,
+    "56": -54.81819999999999
+  }
+}

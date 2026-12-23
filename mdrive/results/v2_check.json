@@ -1,0 +1,17 @@
+{
+  "actual": {
+    "max_pair_D": 2.871236698530982,
+    "mixture_power_upper": 0.8985801944424551,
+    "lower_m": 1.8163063013550635
+  },
+  "reference": {
+    "max_pair_D": 2.871236698530982,
+    "mixture_power_upper": 0.8985801944424551,
+    "lower_m": 1.8316679579721518
+  },
+  "threshold": {
+    "max_pair_D": 2.7538290469588196,
+    "mixture_power_upper": 0.8849084215059096,
+    "lower_m": 0.24797585450791798
+  }
+}

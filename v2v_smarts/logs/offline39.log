@@ -1,0 +1,74 @@
+Channels:
+ - conda-forge
+Platform: osx-arm64
+Collecting package metadata (repodata.json): ...working... done
+Solving environment: ...working... done
+
+OfflineError: EnforceUnusedAdapter called with url https://conda.anaconda.org/conda-forge/osx-arm64/bullet-cpp-3.25-py39hbc50386_4.conda.
+This command is using a remote connection in offline mode.
+
+OfflineError: EnforceUnusedAdapter called with url https://conda.anaconda.org/conda-forge/osx-arm64/bullet-cpp-3.25-py39hbc50386_4.conda.
+This command is using a remote connection in offline mode.
+
+
+## Package Plan ##
+
+  environment location: /Users/dukangshao/Documents/车辆通信实验/.conda-smarts
+
+  added / updated specs:
+    - numpy[version='<2']
+    - pip
+    - pybullet[version='>=3,<4']
+    - python=3.9
+
+
+The following packages will be downloaded:
+
+    package                    |            build
+    ---------------------------|-----------------
+    bullet-cpp-3.25            |   py39hbc50386_4        37.7 MB  conda-forge
+    ------------------------------------------------------------
+                                           Total:        37.7 MB
+
+The following NEW packages will be INSTALLED:
+
+  _openmp_mutex      conda-forge/osx-arm64::_openmp_mutex-4.5-8_kmp_llvm 
+  bullet-cpp         conda-forge/osx-arm64::bullet-cpp-3.25-py39hbc50386_4 
+  bzip2              conda-forge/osx-arm64::bzip2-1.0.8-h4e30115_10 
+  ca-certificates    conda-forge/noarch::ca-certificates-2026.11.20-hbd8a1cb_0 
+  libblas            conda-forge/osx-arm64::libblas-3.11.0-12_h51639a9_openblas 
+  libcblas           conda-forge/osx-arm64::libcblas-3.11.0-12_hb0561ab_openblas 
+  libcxx             conda-forge/osx-arm64::libcxx-23.1.7-hc645fd0_0 
+  libexpat           conda-forge/osx-arm64::libexpat-2.11.0-h367fcd6_0 
+  libffi             conda-forge/osx-arm64::libffi-3.7.0-h47dc5ef_1 
+  libgcc             conda-forge/osx-arm64::libgcc-16.2.0-h3cf6597_8 
+  libgfortran        conda-forge/osx-arm64::libgfortran-16.2.0-h07b0088_8 
+  libgfortran5       conda-forge/osx-arm64::libgfortran5-16.2.0-hdb7a957_8 
+  liblapack          conda-forge/osx-arm64::liblapack-3.11.0-12_hd9741b5_openblas 
+  liblzma            conda-forge/osx-arm64::liblzma-5.8.5-hd9a3630_0 
+  libopenblas        conda-forge/osx-arm64::libopenblas-0.3.34-openmp_h5e6e99c_1 
+  libsqlite          conda-forge/osx-arm64::libsqlite-3.55.0-hcf5279c_100 
+  libxcb             conda-forge/osx-arm64::libxcb-1.17.0-hbffa61f_3 
+  libzlib            conda-forge/osx-arm64::libzlib-1.3.2-hd9a3630_4 
+  llvm-openmp        conda-forge/osx-arm64::llvm-openmp-23.1.7-ha11b98b_0 
+  ncurses            conda-forge/osx-arm64::ncurses-6.6-he64c551_1 
+  numpy              conda-forge/osx-arm64::numpy-1.26.4-py39h7aa2656_0 
+  openssl            conda-forge/osx-arm64::openssl-3.6.5-h55eecbc_0 
+  pip                conda-forge/noarch::pip-25.2-pyh8b19718_0 
+  pthread-stubs      conda-forge/osx-arm64::pthread-stubs-0.4-hb001647_1004 
+  pybullet           conda-forge/osx-arm64::pybullet-3.25-py39he24f47d_4 
+  python             conda-forge/osx-arm64::python-3.9.23-h7139b31_0_cpython 
+  python_abi         conda-forge/noarch::python_abi-3.9-9_cp39 
+  readline           conda-forge/osx-arm64::readline-8.3-hf868849_2 
+  setuptools         conda-forge/noarch::setuptools-80.9.0-pyhff2d567_0 
+  tk                 conda-forge/osx-arm64::tk-8.6.13-hbeba79b_4 
+  tzdata             conda-forge/noarch::tzdata-2026e-h5d301ff_0 
+  wheel              conda-forge/noarch::wheel-0.45.1-pyhd8ed1ab_1 
+  xorg-libx11        conda-forge/osx-arm64::xorg-libx11-1.8.14-hbffa61f_0 
+  xorg-libxau        conda-forge/osx-arm64::xorg-libxau-1.0.12-hb001647_2 
+  xorg-libxdmcp      conda-forge/osx-arm64::xorg-libxdmcp-1.1.5-hb001647_2 
+  xorg-libxext       conda-forge/osx-arm64::xorg-libxext-1.3.7-hb001647_1 
+
+
+
+Downloading and Extracting Packages: ...working... done

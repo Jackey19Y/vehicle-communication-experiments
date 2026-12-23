@@ -1,0 +1,13 @@
+case,role,contact_s,contact_v,direction,shift_s,clear_s,min_DE_m,min_other_m,nearest,at_s,offroad,stop_s,end_speed,guided_plans,brake_seconds
+guided_7,F1,,,right,4.1,6.85,1.771,4.138,history-vehicle-1674,5.85,0,,11.718,31,0.1
+guided_7,F2,,,left,5.7,8.75,1.455,1.055,history-vehicle-1674,2.05,0,,11.628,25,0.7
+guided_7,F3,,,same,,8.1,1.991,4.11,F2,4.15,0,,10.673,0,0.0
+guided_21,F1,,,right,4.1,6.9,1.753,4.013,history-vehicle-1674,5.6,0,,11.706,31,0.0
+guided_21,F2,,,left,5.7,8.75,1.448,1.055,history-vehicle-1674,2.05,0,,11.628,25,0.7
+guided_21,F3,,,same,,8.05,1.912,4.311,F2,3.85,0,,10.333,0,0.0
+guided_73,F1,,,right,4.05,7.0,1.802,3.833,history-vehicle-1674,5.3,0,,11.684,31,0.0
+guided_73,F2,,,left,5.65,8.8,1.462,1.055,history-vehicle-1674,2.05,0,,11.642,25,0.5
+guided_73,F3,,,same,,8.1,1.923,4.382,history-vehicle-1674,3.6,0,,10.429,0,0.0
+guided_123,F1,,,right,4.1,6.95,1.796,3.897,history-vehicle-1674,5.35,0,,11.672,31,0.0
+guided_123,F2,,,left,5.65,8.8,1.465,1.055,history-vehicle-1674,2.05,0,,11.692,25,0.55
+guided_123,F3,,,same,,8.1,2.02,4.39,history-vehicle-1674,3.55,0,,10.519,0,0.0

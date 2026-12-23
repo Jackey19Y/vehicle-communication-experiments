@@ -1,0 +1,18 @@
+/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/bin/python 3.9.23 | packaged by conda-forge | (main, Jun  4 2025, 18:02:02) 
+[Clang 18.1.8 ] /Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/site-packages/smarts/__init__.py
+Traceback (most recent call last):
+  File "/Users/dukangshao/Documents/车辆通信实验/v2v_smarts/runner.py", line 80, in <module>
+    probe([20.], True)
+  File "/Users/dukangshao/Documents/车辆通信实验/v2v_smarts/runner.py", line 57, in probe
+    obs, _ = env.reset(seed=42)
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/site-packages/gymnasium/wrappers/order_enforcing.py", line 61, in reset
+    return self.env.reset(**kwargs)
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/site-packages/smarts/env/gymnasium/hiway_env_v1.py", line 345, in reset
+    scenario = next(self._scenarios_iterator)
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/site-packages/smarts/core/scenario.py", line 293, in variations_for_all_scenario_roots
+    yield Scenario(
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/site-packages/smarts/core/scenario.py", line 156, in __init__
+    os.makedirs(self._log_dir, exist_ok=True)
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/os.py", line 225, in makedirs
+    mkdir(name, mode)
+PermissionError: [Errno 1] Operation not permitted: '/Users/dukangshao/.smarts/_sumo_run_logs'

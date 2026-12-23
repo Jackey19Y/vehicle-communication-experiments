@@ -1,0 +1,12 @@
+{
+  "caused_by": "None",
+  "error": "NoWritablePkgsDirError: No writeable pkgs directories configured.\n  - /Users/dukangshao/miniconda3/pkgs\n  - /Users/dukangshao/.conda/pkgs",
+  "exception_name": "NoWritablePkgsDirError",
+  "exception_type": "<class 'conda.exceptions.NoWritablePkgsDirError'>",
+  "message": "No writeable pkgs directories configured.\n  - /Users/dukangshao/miniconda3/pkgs\n  - /Users/dukangshao/.conda/pkgs",
+  "pkgs_dirs": [
+    "/Users/dukangshao/miniconda3/pkgs",
+    "/Users/dukangshao/.conda/pkgs"
+  ]
+}
+

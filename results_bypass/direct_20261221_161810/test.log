@@ -1,0 +1,7 @@
+Passed rotation/translation, rear axle, category and padding checks.
+<All keys matched successfully>
+parameters 14274384
+CFG False max xy error (m) 5.722046e-05 max heading vector error 1.1920929e-06
+CFG True max xy error (m) 0.0 max heading vector error 0.0
+RoadMap fragments on the route: 61
+Passed Agent.act, live SMARTS RoadMap with 507 lane fragments: (-6.0, -0.002523840773621819)

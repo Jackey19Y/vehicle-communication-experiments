@@ -1,0 +1,2 @@
+scenario,group,delay,loss,reach,n,hits,clear,clear_s,min_gap,vru_gap,max_decel,observed,brake,overlaps
+S5,A,0,0,80,5,0,0,,,,6.0,,0.0,0

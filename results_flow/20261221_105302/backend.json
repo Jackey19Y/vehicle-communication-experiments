@@ -1,0 +1,260 @@
+{
+  "rule_one": {
+    "chassis": [
+      "BoxChassis",
+      "BoxChassis",
+      "BoxChassis",
+      "BoxChassis",
+      "BoxChassis",
+      "BoxChassis",
+      "BoxChassis"
+    ],
+    "sumo_process": true,
+    "sumo_version": [
+      [
+        22,
+        "SUMO 1.29.0"
+      ]
+    ],
+    "providers": [
+      "AgentPhysicsProvider",
+      "DirectControlProvider",
+      "MotionPlannerProvider",
+      "TrajectoryInterpolationProvider",
+      "SumoTrafficSimulation",
+      "LocalTrafficProvider",
+      "TrafficHistoryProvider",
+      "SignalProvider"
+    ],
+    "traffic": [
+      "SumoTrafficSimulation",
+      "LocalTrafficProvider",
+      "TrafficHistoryProvider"
+    ],
+    "road_map": "SumoRoadNetwork",
+    "ids": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D",
+      "E": "E",
+      "L": "L",
+      "R": "R"
+    }
+  },
+  "rule_relay": {
+    "chassis": [
+      "BoxChassis",
+      "BoxChassis",
+      "BoxChassis",
+      "BoxChassis",
+      "BoxChassis",
+      "BoxChassis",
+      "BoxChassis"
+    ],
+    "sumo_process": true,
+    "sumo_version": [
+      [
+        22,
+        "SUMO 1.29.0"
+      ]
+    ],
+    "providers": [
+      "AgentPhysicsProvider",
+      "DirectControlProvider",
+      "MotionPlannerProvider",
+      "TrajectoryInterpolationProvider",
+      "SumoTrafficSimulation",
+      "LocalTrafficProvider",
+      "TrafficHistoryProvider",
+      "SignalProvider"
+    ],
+    "traffic": [
+      "SumoTrafficSimulation",
+      "LocalTrafficProvider",
+      "TrafficHistoryProvider"
+    ],
+    "road_map": "SumoRoadNetwork",
+    "ids": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D",
+      "E": "E",
+      "L": "L",
+      "R": "R"
+    }
+  },
+  "flow_one": {
+    "chassis": [
+      "BoxChassis",
+      "BoxChassis",
+      "BoxChassis",
+      "BoxChassis",
+      "BoxChassis",
+      "BoxChassis",
+      "BoxChassis"
+    ],
+    "sumo_process": true,
+    "sumo_version": [
+      [
+        22,
+        "SUMO 1.29.0"
+      ]
+    ],
+    "providers": [
+      "AgentPhysicsProvider",
+      "DirectControlProvider",
+      "MotionPlannerProvider",
+      "TrajectoryInterpolationProvider",
+      "SumoTrafficSimulation",
+      "LocalTrafficProvider",
+      "TrafficHistoryProvider",
+      "SignalProvider"
+    ],
+    "traffic": [
+      "SumoTrafficSimulation",
+      "LocalTrafficProvider",
+      "TrafficHistoryProvider"
+    ],
+    "road_map": "SumoRoadNetwork",
+    "ids": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D",
+      "E": "E",
+      "L": "L",
+      "R": "R"
+    }
+  },
+  "flow_relay": {
+    "chassis": [
+      "BoxChassis",
+      "BoxChassis",
+      "BoxChassis",
+      "BoxChassis",
+      "BoxChassis",
+      "BoxChassis",
+      "BoxChassis"
+    ],
+    "sumo_process": true,
+    "sumo_version": [
+      [
+        22,
+        "SUMO 1.29.0"
+      ]
+    ],
+    "providers": [
+      "AgentPhysicsProvider",
+      "DirectControlProvider",
+      "MotionPlannerProvider",
+      "TrajectoryInterpolationProvider",
+      "SumoTrafficSimulation",
+      "LocalTrafficProvider",
+      "TrafficHistoryProvider",
+      "SignalProvider"
+    ],
+    "traffic": [
+      "SumoTrafficSimulation",
+      "LocalTrafficProvider",
+      "TrafficHistoryProvider"
+    ],
+    "road_map": "SumoRoadNetwork",
+    "ids": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D",
+      "E": "E",
+      "L": "L",
+      "R": "R"
+    }
+  },
+  "flow_off": {
+    "chassis": [
+      "BoxChassis",
+      "BoxChassis",
+      "BoxChassis",
+      "BoxChassis",
+      "BoxChassis",
+      "BoxChassis",
+      "BoxChassis"
+    ],
+    "sumo_process": true,
+    "sumo_version": [
+      [
+        22,
+        "SUMO 1.29.0"
+      ]
+    ],
+    "providers": [
+      "AgentPhysicsProvider",
+      "DirectControlProvider",
+      "MotionPlannerProvider",
+      "TrajectoryInterpolationProvider",
+      "SumoTrafficSimulation",
+      "LocalTrafficProvider",
+      "TrafficHistoryProvider",
+      "SignalProvider"
+    ],
+    "traffic": [
+      "SumoTrafficSimulation",
+      "LocalTrafficProvider",
+      "TrafficHistoryProvider"
+    ],
+    "road_map": "SumoRoadNetwork",
+    "ids": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D",
+      "E": "E",
+      "L": "L",
+      "R": "R"
+    }
+  },
+  "flow_one_repeat": {
+    "chassis": [
+      "BoxChassis",
+      "BoxChassis",
+      "BoxChassis",
+      "BoxChassis",
+      "BoxChassis",
+      "BoxChassis",
+      "BoxChassis"
+    ],
+    "sumo_process": true,
+    "sumo_version": [
+      [
+        22,
+        "SUMO 1.29.0"
+      ]
+    ],
+    "providers": [
+      "AgentPhysicsProvider",
+      "DirectControlProvider",
+      "MotionPlannerProvider",
+      "TrajectoryInterpolationProvider",
+      "SumoTrafficSimulation",
+      "LocalTrafficProvider",
+      "TrafficHistoryProvider",
+      "SignalProvider"
+    ],
+    "traffic": [
+      "SumoTrafficSimulation",
+      "LocalTrafficProvider",
+      "TrafficHistoryProvider"
+    ],
+    "road_map": "SumoRoadNetwork",
+    "ids": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D",
+      "E": "E",
+      "L": "L",
+      "R": "R"
+    }
+  }
+}

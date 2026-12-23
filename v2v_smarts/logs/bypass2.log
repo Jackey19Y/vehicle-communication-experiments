@@ -1,0 +1,10 @@
+/Users/dukangshao/Documents/车辆通信实验/results_bypass/20261221_110128
+<All keys matched successfully>
+parameters 14274384
+start crash [('F2', (-7715.611959053502, -6705.209475194804, 3.1227973467391426, 10.08004067824616, 1.47, 3.68), '499_5'), ('F3', (-7732.605854512691, -6702.670409668066, 3.152050745937233, 10.215063368629867, 1.47, 3.68), '482_5')]
+Traceback (most recent call last):
+  File "/Users/dukangshao/Documents/车辆通信实验/v2v_smarts/bypass/sim.py", line 211, in <module>
+    run(case,out,history,model)
+  File "/Users/dukangshao/Documents/车辆通信实验/v2v_smarts/bypass/sim.py", line 140, in run
+    assert set(obs)==set(INIT)
+AssertionError

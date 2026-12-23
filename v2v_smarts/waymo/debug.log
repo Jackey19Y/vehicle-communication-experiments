@@ -1,0 +1,15 @@
+Timeout (0:00:15)!
+Thread 0x00000001f5cca180 (most recent call first):
+  File "/Users/dukangshao/Documents/\u8f66\u8f86\u901a\u4fe1\u5b9e\u9a8c/.conda-smarts/lib/python3.9/site-packages/smarts/core/utils/cache.py", line 87 in __init__
+  File "/Users/dukangshao/Documents/\u8f66\u8f86\u901a\u4fe1\u5b9e\u9a8c/.conda-smarts/lib/python3.9/site-packages/smarts/core/utils/cache.py", line 122 in __get__
+  File "/Users/dukangshao/Documents/\u8f66\u8f86\u901a\u4fe1\u5b9e\u9a8c/.conda-smarts/lib/python3.9/site-packages/smarts/core/bubble_manager.py", line 614 in _sync_cursors
+  File "/Users/dukangshao/Documents/\u8f66\u8f86\u901a\u4fe1\u5b9e\u9a8c/.conda-smarts/lib/python3.9/site-packages/smarts/core/bubble_manager.py", line 574 in step
+  File "/Users/dukangshao/Documents/\u8f66\u8f86\u901a\u4fe1\u5b9e\u9a8c/.conda-smarts/lib/python3.9/site-packages/smarts/core/utils/cache.py", line 136 in wrapper
+  File "/Users/dukangshao/Documents/\u8f66\u8f86\u901a\u4fe1\u5b9e\u9a8c/.conda-smarts/lib/python3.9/site-packages/smarts/core/smarts.py", line 343 in _step
+  File "/Users/dukangshao/Documents/\u8f66\u8f86\u901a\u4fe1\u5b9e\u9a8c/.conda-smarts/lib/python3.9/site-packages/smarts/core/smarts.py", line 273 in step
+  File "/Users/dukangshao/Documents/\u8f66\u8f86\u901a\u4fe1\u5b9e\u9a8c/.conda-smarts/lib/python3.9/site-packages/smarts/core/smarts.py", line 537 in _reset
+  File "/Users/dukangshao/Documents/\u8f66\u8f86\u901a\u4fe1\u5b9e\u9a8c/.conda-smarts/lib/python3.9/site-packages/smarts/core/smarts.py", line 474 in reset
+  File "/Users/dukangshao/Documents/\u8f66\u8f86\u901a\u4fe1\u5b9e\u9a8c/.conda-smarts/lib/python3.9/site-packages/smarts/env/gymnasium/hiway_env_v1.py", line 348 in reset
+  File "/Users/dukangshao/Documents/\u8f66\u8f86\u901a\u4fe1\u5b9e\u9a8c/.conda-smarts/lib/python3.9/site-packages/gymnasium/wrappers/order_enforcing.py", line 61 in reset
+  File "/Users/dukangshao/Documents/\u8f66\u8f86\u901a\u4fe1\u5b9e\u9a8c/v2v_smarts/waymo/intervene.py", line 41 in start
+  File "/Users/dukangshao/Documents/\u8f66\u8f86\u901a\u4fe1\u5b9e\u9a8c/v2v_smarts/waymo/intervene.py", line 47 in <module>

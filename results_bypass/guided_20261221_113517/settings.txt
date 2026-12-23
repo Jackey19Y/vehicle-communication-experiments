@@ -1,0 +1,1 @@
+hooks = x_start, projection blend = 0.77, horizon = 8s, westbound corridor only

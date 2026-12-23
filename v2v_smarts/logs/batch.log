@@ -1,0 +1,69 @@
+test_boundary (tests.test_control.Control) ... ok
+test_duplicate_order (tests.test_control.Control) ... ok
+test_fallback (tests.test_control.Control) ... ok
+test_fixed_samples_and_no_shortcut (tests.test_control.Control) ... ok
+test_priority (tests.test_control.Control) ... ok
+test_relay (tests.test_control.Control) ... ok
+test_visibility (tests.test_control.Control) ... ok
+test_offline_first_interval (tests.test_geometry.Geometry) ... ok
+test_position_binding_and_initial_checks (tests.test_geometry.Geometry) ... ok
+test_stop_limit (tests.test_geometry.Geometry) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.006s
+
+OK
+RESULT /Users/dukangshao/Documents/车辆通信实验/results_smarts/20261220_220848_142266
+/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/site-packages/smarts/core/utils/sumo_utils.py:445: UserWarning: Use of deprecated parameter lane in function moveToXY, use laneIndex instead.
+  return method(*args, **kwargs)
+cruise_42 OK None  0
+off_42 OK 1.6 local 0
+one_42 OK 1.1 local 5
+relay_42 OK 0.35 V2V 10
+outage_42 OK 1.6 local 5
+late_42 OK 1.1 local 10
+first six verified {'first_six': True, 'cruise': True, 'one_relay': {'steps': 141, 'equal_length': True, 'actions_equal': True, 'max_dx_m': 0.0, 'max_dy_m': 0.0, 'max_dv_mps': 0.0, 'passed': True}, 'one_relay_passed': True, 'off_outage': {'steps': 141, 'equal_length': True, 'actions_equal': True, 'max_dx_m': 0.0, 'max_dy_m': 0.0, 'max_dv_mps': 0.0, 'passed': True}, 'off_outage_passed': True, 'one_late': {'steps': 141, 'equal_length': True, 'actions_equal': True, 'max_dx_m': 0.0, 'max_dy_m': 0.0, 'max_dv_mps': 0.0, 'passed': True}, 'one_late_passed': True, 'initial': True, 'timing': True, 'visibility': True, 'fallback': True, 'advance_s': 0.75}
+single_42 OK 0.5 V2V 2
+lossy_42 OK 0.5 V2V 8
+single_43 OK 0.55 V2V 2
+lossy_43 OK 0.5 V2V 10
+single_44 OK 0.45 V2V 2
+lossy_44 OK 0.45 V2V 8
+single_45 OK 1.15 local 2
+lossy_45 OK 0.55 V2V 9
+single_46 OK 1.15 local 2
+lossy_46 OK 0.55 V2V 8
+single_47 OK 0.45 V2V 2
+lossy_47 OK 0.45 V2V 7
+single_48 OK 1.2 local 2
+lossy_48 OK 0.65 V2V 9
+single_49 OK 0.5 V2V 2
+lossy_49 OK 0.5 V2V 9
+single_50 OK 1.6 local 1
+lossy_50 OK 0.55 V2V 9
+single_51 OK 1.6 local 1
+lossy_51 OK 0.65 V2V 9
+single_52 OK 1.1 local 2
+lossy_52 OK 0.75 V2V 8
+single_53 OK 0.4 V2V 2
+lossy_53 OK 0.4 V2V 10
+single_54 OK 1.6 local 1
+lossy_54 OK 0.65 V2V 7
+single_55 OK 0.5 V2V 2
+lossy_55 OK 0.5 V2V 8
+single_56 OK 1.6 local 1
+lossy_56 OK 0.65 V2V 9
+single_57 OK 1.6 local 1
+lossy_57 OK 0.45 V2V 9
+single_58 OK 1.1 local 2
+lossy_58 OK 0.55 V2V 9
+single_59 OK 0.5 V2V 2
+lossy_59 OK 0.5 V2V 9
+single_60 OK 0.5 V2V 2
+lossy_60 OK 0.5 V2V 10
+single_61 OK 1.6 local 1
+lossy_61 OK 0.55 V2V 8
+delay150_42 OK 0.45 V2V 10
+delay250_42 OK 0.55 V2V 10
+relay_42_repeat OK 0.35 V2V 10
+verified {'first_six': True, 'cruise': True, 'one_relay': {'steps': 141, 'equal_length': True, 'actions_equal': True, 'max_dx_m': 0.0, 'max_dy_m': 0.0, 'max_dv_mps': 0.0, 'passed': True}, 'one_relay_passed': True, 'off_outage': {'steps': 141, 'equal_length': True, 'actions_equal': True, 'max_dx_m': 0.0, 'max_dy_m': 0.0, 'max_dv_mps': 0.0, 'passed': True}, 'off_outage_passed': True, 'one_late': {'steps': 141, 'equal_length': True, 'actions_equal': True, 'max_dx_m': 0.0, 'max_dy_m': 0.0, 'max_dv_mps': 0.0, 'passed': True}, 'one_late_passed': True, 'initial': True, 'timing': True, 'visibility': True, 'fallback': True, 'advance_s': 0.75, 'weak': {'valid': 20, 'Q1': 0.0, 'median': 0.45, 'Q3': 0.95, 'B_changed': 6}, 'delay150': True, 'delay250': True, 'replay': True}

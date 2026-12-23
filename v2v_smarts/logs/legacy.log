@@ -1,0 +1,13 @@
+test_complete_loss_matches_off (test_experiment.TestNetwork.test_complete_loss_matches_off) ... ok
+test_distance_closed_form (test_experiment.TestNetwork.test_distance_closed_form) ... ok
+test_fast_local (test_experiment.TestNetwork.test_fast_local) ... ok
+test_no_shortcut (test_experiment.TestNetwork.test_no_shortcut) ... ok
+test_old_and_duplicate (test_experiment.TestNetwork.test_old_and_duplicate) ... ok
+test_relay_timing (test_experiment.TestNetwork.test_relay_timing) ... ok
+test_reproducible_and_paired (test_experiment.TestNetwork.test_reproducible_and_paired) ... ok
+test_ttl (test_experiment.TestNetwork.test_ttl) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.026s
+
+OK

@@ -1,0 +1,44 @@
+{
+  "bound_known_before_choice": {
+    "0": {
+      "V": 0.0,
+      "best_tpr": 0.04999999999999999
+    },
+    "1": {
+      "V": 11.111111111111105,
+      "best_tpr": 0.9543404093359655,
+      "first_action_by_mask": {
+        "0": 0,
+        "1": 1
+      }
+    },
+    "2": {
+      "V": 11.111111111111105,
+      "best_tpr": 0.9543404093359655
+    },
+    "first_budget_for_90pct": 1
+  },
+  "bound_known_after_choice": {
+    "0": {
+      "V": 0.0,
+      "best_tpr": 0.04999999999999999
+    },
+    "1": {
+      "V": 0.0,
+      "best_tpr": 0.04999999999999999
+    },
+    "2": {
+      "V": 11.111111111111105,
+      "best_tpr": 0.9543404093359655
+    },
+    "first_budget_for_90pct": 2
+  },
+  "randomized_blind_ceiling": 0.55,
+  "overshoot_slope_1": 0.9208337389609407,
+  "stopping": {
+    "naive": 0.08007552565467004,
+    "capped": 0.05,
+    "alpha": 0.05
+  },
+  "subgaussian_sufficient_D": 4.593712856970164
+}

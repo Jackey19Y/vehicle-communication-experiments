@@ -1,0 +1,11 @@
+free [] median batch ms 308.4
+crash ['3.05 D+E', '6.85 E+F1'] median batch ms 300.5
+route ['3.05 D+E', '6.8 E+F1'] median batch ms 303.8
+assist ['3.05 D+E'] median batch ms 305.0
+Verified 420 predictions and 1656 action intervals.
+Traceback (most recent call last):
+  File "/Users/dukangshao/Documents/车辆通信实验/v2v_smarts/bypass/movie.py", line 108, in <module>
+    cmd=[imageio_ffmpeg.get_ffmpeg_exe(),'-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s','1920x1080','-r','20','-i','-','-c:v','libx264','-crf','16','-preset','veryfast','-pix_fmt','yuv420p','-movflags','+faststart',str(target)]
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/site-packages/imageio_ffmpeg/_utils.py", line 33, in get_ffmpeg_exe
+    raise RuntimeError(
+RuntimeError: No ffmpeg exe could be found. Install ffmpeg on your system, or set the IMAGEIO_FFMPEG_EXE environment variable.

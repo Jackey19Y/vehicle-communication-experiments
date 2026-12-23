@@ -1,0 +1,9 @@
+/Users/dukangshao/Documents/车辆通信实验/results_bypass/guided_20261221_113322
+<All keys matched successfully>
+parameters 14274384
+Traceback (most recent call last):
+  File "/Users/dukangshao/Documents/车辆通信实验/v2v_smarts/bypass/guided.py", line 162, in <module>
+    trial(out,model,history,mode,int(seed or 42))
+  File "/Users/dukangshao/Documents/车辆通信实验/v2v_smarts/bypass/guided.py", line 148, in trial
+    s.run(name,out,hist,model,policy,guard=policy.guard)
+TypeError: run() got an unexpected keyword argument 'guard'

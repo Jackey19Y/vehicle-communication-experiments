@@ -1,0 +1,12 @@
+Timeout (0:00:15)!
+Thread 0x00000001f5cca180 (most recent call first):
+  File "/Users/dukangshao/Documents/\u8f66\u8f86\u901a\u4fe1\u5b9e\u9a8c/.conda-smarts/lib/python3.9/site-packages/smarts/core/smarts.py", line 1566 in _check_ground_plane
+  File "/Users/dukangshao/Documents/\u8f66\u8f86\u901a\u4fe1\u5b9e\u9a8c/.conda-smarts/lib/python3.9/site-packages/smarts/core/smarts.py", line 1431 in _step_providers
+  File "/Users/dukangshao/Documents/\u8f66\u8f86\u901a\u4fe1\u5b9e\u9a8c/.conda-smarts/lib/python3.9/site-packages/smarts/core/smarts.py", line 332 in _step
+  File "/Users/dukangshao/Documents/\u8f66\u8f86\u901a\u4fe1\u5b9e\u9a8c/.conda-smarts/lib/python3.9/site-packages/smarts/core/smarts.py", line 273 in step
+  File "/Users/dukangshao/Documents/\u8f66\u8f86\u901a\u4fe1\u5b9e\u9a8c/.conda-smarts/lib/python3.9/site-packages/smarts/core/smarts.py", line 537 in _reset
+  File "/Users/dukangshao/Documents/\u8f66\u8f86\u901a\u4fe1\u5b9e\u9a8c/.conda-smarts/lib/python3.9/site-packages/smarts/core/smarts.py", line 474 in reset
+  File "/Users/dukangshao/Documents/\u8f66\u8f86\u901a\u4fe1\u5b9e\u9a8c/.conda-smarts/lib/python3.9/site-packages/smarts/env/gymnasium/hiway_env_v1.py", line 348 in reset
+  File "/Users/dukangshao/Documents/\u8f66\u8f86\u901a\u4fe1\u5b9e\u9a8c/.conda-smarts/lib/python3.9/site-packages/gymnasium/wrappers/order_enforcing.py", line 61 in reset
+  File "/Users/dukangshao/Documents/\u8f66\u8f86\u901a\u4fe1\u5b9e\u9a8c/v2v_smarts/waymo/intervene.py", line 42 in start
+  File "/Users/dukangshao/Documents/\u8f66\u8f86\u901a\u4fe1\u5b9e\u9a8c/v2v_smarts/waymo/intervene.py", line 48 in <module>

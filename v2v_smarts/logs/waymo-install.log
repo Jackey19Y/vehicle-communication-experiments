@@ -1,0 +1,5 @@
+Collecting protobuf==3.20.3
+  Downloading protobuf-3.20.3-py2.py3-none-any.whl.metadata (720 bytes)
+Downloading protobuf-3.20.3-py2.py3-none-any.whl (162 kB)
+Installing collected packages: protobuf
+Successfully installed protobuf-3.20.3

@@ -1,0 +1,30 @@
+{
+  "alias": {
+    "D_upper": 0.06313349002528938,
+    "power_upper": 0.05685673681312278,
+    "gap_lower_m": 0.08786847316701424
+  },
+  "hard": {
+    "D_upper": 2.921395419242728,
+    "power_upper": 0.899117968417966,
+    "gap_lower_m": 0.19954402935000803
+  },
+  "convex": {
+    "D_upper": 0.4549867064579273,
+    "power_upper": 0.11704935094498069,
+    "gap_lower_m": 0.3266316550387701
+  },
+  "containment_checks": 315,
+  "domain": [
+    [
+      -0.08,
+      0.08
+    ],
+    [
+      -0.08,
+      0.08
+    ]
+  ],
+  "bounded_active_gain_actual_target_m": 0.009910000000000002,
+  "bounded_active_gain_reference_target_m": 0.008580000000000004
+}

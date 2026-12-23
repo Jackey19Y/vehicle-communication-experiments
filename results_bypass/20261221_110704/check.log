@@ -1,0 +1,6 @@
+free [] median batch ms 308.4
+crash ['3.05 D+E', '6.85 E+F1'] median batch ms 300.5
+route ['3.05 D+E', '6.8 E+F1'] median batch ms 303.8
+assist ['3.05 D+E'] median batch ms 305.0
+Verified 420 predictions and 1656 action intervals.
+results_bypass/20261221_110704/Waymo追尾绕行对照.mp4 398 19.9

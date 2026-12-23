@@ -1,0 +1,147 @@
+/Users/dukangshao/Documents/车辆通信实验/results_incident/20261220_234757
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/multiprocessing/spawn.py", line 116, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/multiprocessing/spawn.py", line 125, in _main
+    prepare(preparation_data)
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/multiprocessing/spawn.py", line 236, in prepare
+    _fixup_main_from_path(data['init_main_from_path'])
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/multiprocessing/spawn.py", line 287, in _fixup_main_from_path
+    main_content = runpy.run_path(main_path,
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/runpy.py", line 288, in run_path
+    return _run_module_code(code, init_globals, run_name,
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/runpy.py", line 97, in _run_module_code
+    _run_code(code, mod_globals, init_globals,
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/runpy.py", line 87, in _run_code
+    exec(code, run_globals)
+  File "/Users/dukangshao/Documents/车辆通信实验/v2v_smarts/incident.py", line 10, in <module>
+    out.mkdir(parents=True)
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/pathlib.py", line 1251, in mkdir
+    self._accessor.mkdir(self, mode)
+FileExistsError: [Errno 17] File exists: '/Users/dukangshao/Documents/车辆通信实验/results_incident/20261220_234757'
+/Users/dukangshao/Documents/车辆通信实验/results_incident/20261220_234758
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/multiprocessing/spawn.py", line 116, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/multiprocessing/spawn.py", line 125, in _main
+    prepare(preparation_data)
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/multiprocessing/spawn.py", line 236, in prepare
+    _fixup_main_from_path(data['init_main_from_path'])
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/multiprocessing/spawn.py", line 287, in _fixup_main_from_path
+    main_content = runpy.run_path(main_path,
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/runpy.py", line 288, in run_path
+    return _run_module_code(code, init_globals, run_name,
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/runpy.py", line 97, in _run_module_code
+    _run_code(code, mod_globals, init_globals,
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/runpy.py", line 87, in _run_code
+    exec(code, run_globals)
+  File "/Users/dukangshao/Documents/车辆通信实验/v2v_smarts/incident.py", line 91, in <module>
+    cases[k]=trial(gap,k)
+  File "/Users/dukangshao/Documents/车辆通信实验/v2v_smarts/incident.py", line 29, in trial
+    env=stack.enter_context(closing(gym.make('smarts.env:hiway-v1',scenarios=[str(scene)],agent_interfaces=api,
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/site-packages/gymnasium/envs/registration.py", line 802, in make
+    env = env_creator(**env_spec_kwargs)
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/site-packages/smarts/env/gymnasium/hiway_env_v1.py", line 150, in __init__
+    self._scenarios_iterator = Scenario.scenario_variations(
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/site-packages/smarts/core/scenario.py", line 197, in scenario_variations
+    scenario_roots = Scenario.get_scenario_list(scenarios_or_scenarios_dirs)
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/site-packages/smarts/core/scenario.py", line 172, in get_scenario_list
+    if Scenario.is_valid_scenario(root):
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/site-packages/smarts/core/scenario.py", line 888, in is_valid_scenario
+    road_map, _ = Scenario.build_map(scenario_root)
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/site-packages/smarts/core/scenario.py", line 476, in build_map
+    return map_spec.builder_fn(map_spec)
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/site-packages/smarts/core/default_map_builder.py", line 172, in get_road_map
+    road_map = map_class.from_spec(map_spec)
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/site-packages/smarts/core/sumo_road_network.py", line 219, in from_spec
+    junction_check_proc.start()
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/multiprocessing/process.py", line 121, in start
+    self._popen = self._Popen(self)
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/multiprocessing/context.py", line 224, in _Popen
+    return _default_context.get_context().Process._Popen(process_obj)
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/multiprocessing/context.py", line 284, in _Popen
+    return Popen(process_obj)
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/multiprocessing/popen_spawn_posix.py", line 32, in __init__
+    super().__init__(process_obj)
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/multiprocessing/popen_fork.py", line 19, in __init__
+    self._launch(process_obj)
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/multiprocessing/popen_spawn_posix.py", line 42, in _launch
+    prep_data = spawn.get_preparation_data(process_obj._name)
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/multiprocessing/spawn.py", line 154, in get_preparation_data
+    _check_not_importing_main()
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/multiprocessing/spawn.py", line 134, in _check_not_importing_main
+    raise RuntimeError('''
+RuntimeError: 
+        An attempt has been made to start a new process before the
+        current process has finished its bootstrapping phase.
+
+        This probably means that you are not using fork to start your
+        child processes and you have forgotten to use the proper idiom
+        in the main module:
+
+            if __name__ == '__main__':
+                freeze_support()
+                ...
+
+        The "freeze_support()" line can be omitted if the program
+        is not going to be frozen to produce an executable.
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/multiprocessing/spawn.py", line 116, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/multiprocessing/spawn.py", line 125, in _main
+    prepare(preparation_data)
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/multiprocessing/spawn.py", line 236, in prepare
+    _fixup_main_from_path(data['init_main_from_path'])
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/multiprocessing/spawn.py", line 287, in _fixup_main_from_path
+    main_content = runpy.run_path(main_path,
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/runpy.py", line 288, in run_path
+    return _run_module_code(code, init_globals, run_name,
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/runpy.py", line 97, in _run_module_code
+    _run_code(code, mod_globals, init_globals,
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/runpy.py", line 87, in _run_code
+    exec(code, run_globals)
+  File "/Users/dukangshao/Documents/车辆通信实验/v2v_smarts/incident.py", line 10, in <module>
+    out.mkdir(parents=True)
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/pathlib.py", line 1251, in mkdir
+    self._accessor.mkdir(self, mode)
+FileExistsError: [Errno 17] File exists: '/Users/dukangshao/Documents/车辆通信实验/results_incident/20261220_234758'
+ERROR:SMARTS:Failed to successfully reset after 1 tries.
+Traceback (most recent call last):
+  File "/Users/dukangshao/Documents/车辆通信实验/v2v_smarts/incident.py", line 91, in <module>
+    cases[k]=trial(gap,k)
+  File "/Users/dukangshao/Documents/车辆通信实验/v2v_smarts/incident.py", line 31, in trial
+    obs,_=env.reset(seed=42)
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/site-packages/gymnasium/wrappers/order_enforcing.py", line 61, in reset
+    return self.env.reset(**kwargs)
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/site-packages/smarts/env/gymnasium/hiway_env_v1.py", line 348, in reset
+    observations = self._smarts.reset(
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/site-packages/smarts/core/smarts.py", line 481, in reset
+    raise first_exception
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/site-packages/smarts/core/smarts.py", line 474, in reset
+    return self._reset(scenario, start_time)
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/site-packages/smarts/core/smarts.py", line 511, in _reset
+    self.setup(scenario)
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/site-packages/smarts/core/smarts.py", line 547, in setup
+    provider_state = self._setup_providers(self._scenario)
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/site-packages/smarts/core/smarts.py", line 1290, in _setup_providers
+    new_provider_state = self._handle_provider(provider, provider_error)
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/site-packages/smarts/core/smarts.py", line 1325, in _handle_provider
+    provider_state, recovered = provider.recover(
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/site-packages/smarts/core/sumo_traffic_simulation.py", line 519, in recover
+    raise error
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/site-packages/smarts/core/smarts.py", line 1288, in _setup_providers
+    new_provider_state = provider.setup(scenario)
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/site-packages/smarts/core/sumo_traffic_simulation.py", line 367, in setup
+    self._restart_sumo()
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/site-packages/smarts/core/sumo_traffic_simulation.py", line 340, in _restart_sumo
+    self._initialize_traci_conn(num_retries=traci_retries)
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/site-packages/smarts/core/sumo_traffic_simulation.py", line 236, in _initialize_traci_conn
+    sumo_process.generate(
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/site-packages/smarts/core/utils/sumo_utils.py", line 208, in generate
+    self._sumo_port = networking.find_free_port()
+  File "/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/site-packages/smarts/core/utils/networking.py", line 28, in find_free_port
+    s.bind(("", 0))
+PermissionError: [Errno 1] Operation not permitted

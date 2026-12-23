@@ -1,0 +1,17 @@
+right candidate 100 original 11 min gap F3 (recorded) 0.0 at 7.8
+right candidate 100 fixed 11 min gap F3 (recorded) 0.0 at 7.7
+right candidate 120 original 10 min gap F3 (recorded) 0.0 at 7.6
+original DE overlap 42 clear 2
+fixed DE overlap 49 clear 1
+left DE overlap 49 clear 0
+hide DE overlap 62 clear 2
+ego DE overlap 49 clear 1
+{'case': 'crash', 'role': 'F1', 'hit_s': '6.85', 'contact': 'E', 'hit_speed': 8.397, 'end_v': 0.0, 'min_gap_DE': 0.0, 'max_abs_lat': 0.736, 'offroad': 0}
+{'case': 'type', 'role': 'F1', 'hit_s': '6.75', 'contact': 'E', 'hit_speed': 8.354, 'end_v': 0.0, 'min_gap_DE': 0.0, 'max_abs_lat': 0.758, 'offroad': 0}
+{'case': 'pad', 'role': 'F1', 'hit_s': '6.9', 'contact': 'E', 'hit_speed': 8.301, 'end_v': 0.0, 'min_gap_DE': 0.0, 'max_abs_lat': 0.865, 'offroad': 0}
+{'case': 'fixed', 'role': 'F1', 'hit_s': '6.9', 'contact': 'E', 'hit_speed': 8.531, 'end_v': 0.0, 'min_gap_DE': 0.0, 'max_abs_lat': 0.924, 'offroad': 0}
+{'case': 'axle', 'role': 'F1', 'hit_s': '6.9', 'contact': 'E', 'hit_speed': 8.334, 'end_v': 0.0, 'min_gap_DE': 0.0, 'max_abs_lat': 0.785, 'offroad': 0}
+{'case': 'long', 'role': 'F1', 'hit_s': '6.8', 'contact': 'E', 'hit_speed': 8.547, 'end_v': 0.0, 'min_gap_DE': 0.0, 'max_abs_lat': 0.826, 'offroad': 0}
+{'case': 'select', 'role': 'F1', 'hit_s': '7.05', 'contact': 'E', 'hit_speed': 7.19, 'end_v': 0.0, 'min_gap_DE': 0.0, 'max_abs_lat': 0.703, 'offroad': 0}
+{'case': 'cautious', 'role': 'F1', 'hit_s': '7.25', 'contact': 'E', 'hit_speed': 6.928, 'end_v': 0.0, 'min_gap_DE': 0.0, 'max_abs_lat': 0.862, 'offroad': 0}
+Checked 320 candidate box tests, 8 closed-loop runs and 70 selected paths.

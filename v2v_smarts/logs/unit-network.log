@@ -1,0 +1,14 @@
+test_boundary (tests.test_control.Control) ... ok
+test_duplicate_order (tests.test_control.Control) ... ok
+test_fallback (tests.test_control.Control) ... ok
+test_fixed_samples_and_no_shortcut (tests.test_control.Control) ... ok
+test_priority (tests.test_control.Control) ... ok
+test_relay (tests.test_control.Control) ... ok
+test_visibility (tests.test_control.Control) ... ok
+test_position_binding_and_initial_checks (tests.test_geometry.Geometry) ... ok
+test_stop_limit (tests.test_geometry.Geometry) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.002s
+
+OK

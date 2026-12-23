@@ -1,0 +1,26 @@
+Collecting eclipse-sumo==1.29.0
+  Downloading eclipse_sumo-1.29.0-py3-none-macosx_15_0_arm64.whl.metadata (6.5 kB)
+Requirement already satisfied: sumo-data==1.29.0 in ./.conda-smarts/lib/python3.9/site-packages (1.29.0)
+Downloading eclipse_sumo-1.29.0-py3-none-macosx_15_0_arm64.whl (55.9 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 55.9/55.9 MB 6.3 MB/s  0:00:09
+Installing collected packages: eclipse-sumo
+  Attempting uninstall: eclipse-sumo
+    Found existing installation: eclipse-sumo 1.27.1
+    Uninstalling eclipse-sumo-1.27.1:
+      Successfully uninstalled eclipse-sumo-1.27.1
+Successfully installed eclipse-sumo-1.29.0
+Eclipse SUMO sumo 1.29.0
+ Build features: Darwin-24.6.0 arm64 AppleClang 17.0.0.17000013 Release FMI Proj GUI FMT Intl SWIG Parquet Eigen GDAL CURL GL2PS JuPedSim_legacy JuPedSim_gRPC
+ Copyright (C) 2001-2026 German Aerospace Center (DLR) and others; https://sumo.dlr.de
+
+Eclipse SUMO sumo 1.29.0 is part of SUMO.
+This program and the accompanying materials
+are made available under the terms of the Eclipse Public License v2.0
+which accompanies this distribution, and is available at
+http://www.eclipse.org/legal/epl-v20.html
+This program may also be made available under the following Secondary
+Licenses when the conditions for such availability set forth in the Eclipse
+Public License 2.0 are satisfied: GNU General Public License, version 2
+or later which is available at
+https://www.gnu.org/licenses/old-licenses/gpl-2.0-standalone.html
+SPDX-License-Identifier: EPL-2.0 OR GPL-2.0-or-later

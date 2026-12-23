@@ -1,0 +1,5 @@
+--- SMARTS/scenarios/sumo/straight/3lane_cruise_agents_3/map.net.xml	2026-12-20 21:19:22
++++ v2v_smarts/scenario/map.net.xml	2026-12-20 22:12:39
+@@ -46 +46 @@
+-        <lane id="gneE3_1" index="1" speed="13.89" length="200.00" shape="0.00,100.00 200.00,100.00"/>
++        <lane id="gneE3_1" index="1" speed="20.00" length="200.00" shape="0.00,100.00 200.00,100.00"/>

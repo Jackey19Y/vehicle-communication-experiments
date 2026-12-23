@@ -1,0 +1,34 @@
+Wheel-Version: 1.0
+Generator: skbuild 0.17.6
+Root-Is-Purelib: false
+Tag: cp311-cp311-macosx_14_0_arm64
+
+.conda-smarts/lib/python3.9/site-packages/sumo/bin/sumo:
+	/opt/homebrew/opt/xerces-c/lib/libxerces-c-3.2.dylib (compatibility version 0.0.0, current version 0.0.0)
+	/usr/lib/libz.1.dylib (compatibility version 1.0.0, current version 1.2.12)
+	/opt/homebrew/opt/proj/lib/libproj.25.dylib (compatibility version 25.0.0, current version 25.9.2)
+	/opt/homebrew/opt/gettext/lib/libintl.8.dylib (compatibility version 12.0.0, current version 12.0.0)
+	/opt/homebrew/opt/fox/lib/libFOX-1.6.0.dylib (compatibility version 1.0.0, current version 1.56.0)
+	/opt/homebrew/opt/libx11/lib/libX11.6.dylib (compatibility version 11.0.0, current version 11.0.0)
+	/opt/homebrew/opt/libxext/lib/libXext.6.dylib (compatibility version 11.0.0, current version 11.0.0)
+	/opt/homebrew/opt/freetype/lib/libfreetype.6.dylib (compatibility version 26.0.0, current version 26.0.0)
+	/opt/homebrew/opt/fontconfig/lib/libfontconfig.1.dylib (compatibility version 14.0.0, current version 14.0.0)
+	/opt/homebrew/opt/libxft/lib/libXft.2.dylib (compatibility version 6.0.0, current version 6.8.0)
+	/opt/homebrew/opt/libxcursor/lib/libXcursor.1.dylib (compatibility version 2.0.0, current version 2.2.0)
+	/opt/homebrew/opt/libxrender/lib/libXrender.1.dylib (compatibility version 5.0.0, current version 5.0.0)
+	/opt/homebrew/opt/libxrandr/lib/libXrandr.2.dylib (compatibility version 5.0.0, current version 5.0.0)
+	/opt/homebrew/opt/libxfixes/lib/libXfixes.3.dylib (compatibility version 5.0.0, current version 5.0.0)
+	/opt/homebrew/opt/libxi/lib/libXi.6.dylib (compatibility version 8.0.0, current version 8.0.0)
+	/opt/homebrew/opt/mesa/lib/libGL.1.dylib (compatibility version 4.0.0, current version 4.0.0)
+	/opt/homebrew/opt/mesa-glu/lib/libGLU.1.dylib (compatibility version 5.0.0, current version 5.1.0)
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1336.0.0)
+	/opt/homebrew/opt/jpeg-turbo/lib/libjpeg.8.dylib (compatibility version 8.0.0, current version 8.2.2)
+	/opt/homebrew/opt/libpng/lib/libpng16.16.dylib (compatibility version 56.0.0, current version 56.0.0)
+	/opt/homebrew/opt/libtiff/lib/libtiff.6.dylib (compatibility version 7.0.0, current version 7.0.0)
+	/usr/lib/libbz2.1.0.dylib (compatibility version 1.0.0, current version 1.0.8)
+	/opt/homebrew/opt/geos/lib/libgeos_c.1.dylib (compatibility version 1.0.0, current version 1.17.2)
+	@rpath/libjupedsim.dylib (compatibility version 0.0.0, current version 0.0.0)
+	/usr/lib/libc++.1.dylib (compatibility version 1.0.0, current version 1600.151.0)
+dyld[26207]: Library not loaded: /opt/homebrew/opt/xerces-c/lib/libxerces-c-3.2.dylib
+  Referenced from: <BD32D3F5-6729-37C1-B110-642697A50D15> /Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/site-packages/sumo/bin/sumo
+  Reason: tried: '/opt/homebrew/opt/xerces-c/lib/libxerces-c-3.2.dylib' (no such file), '/System/Volumes/Preboot/Cryptexes/OS/opt/homebrew/opt/xerces-c/lib/libxerces-c-3.2.dylib' (no such file), '/opt/homebrew/opt/xerces-c/lib/libxerces-c-3.2.dylib' (no such file)

@@ -1,0 +1,7 @@
+trial,BC_contact_s,BC_min_m,C_final_v,C_v_at_incident,V2V_tick,plans,median_ms
+rule_one,4.3,0,0.0,18.0,,0,
+rule_relay,,11.1,0.0,18.0,28,0,
+flow_one,4.6,0,0.0,16.362,,46,164.45
+flow_relay,,12.0,0.0,16.362,28,14,167.29
+flow_off,5.15,0,0.0,16.362,,52,174.07
+flow_one_repeat,4.6,0,0.0,16.362,,46,177.65

@@ -1,0 +1,30 @@
+{
+  "rainmaker22/SMART": {
+    "ok": false,
+    "detail": "missing"
+  },
+  "boschresearch/interactive-closed-loop": {
+    "ok": false,
+    "detail": "missing"
+  },
+  "bosch.ckpt": {
+    "ok": true,
+    "detail": "verified"
+  },
+  "cluster_frame_5_2048.pkl": {
+    "ok": false,
+    "detail": "../study/SMART-42e658542b03dd14e1c36c63e214994e4b8c7b36/smart/tokens/cluster_frame_5_2048.pkl"
+  },
+  "map_traj_token5.pkl": {
+    "ok": false,
+    "detail": "../study/SMART-42e658542b03dd14e1c36c63e214994e4b8c7b36/smart/tokens/map_traj_token5.pkl"
+  },
+  "maps": {
+    "ok": false,
+    "detail": "../study/sources/nuplan-maps-v1.0.zip"
+  },
+  "mini": {
+    "ok": false,
+    "detail": "../study/sources/nuplan-v1.1_mini.zip"
+  }
+}

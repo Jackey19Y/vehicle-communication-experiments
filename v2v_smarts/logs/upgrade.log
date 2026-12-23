@@ -1,0 +1,19 @@
+Collecting eclipse-sumo==1.27.1
+  Downloading eclipse_sumo-1.27.1-py3-none-macosx_14_0_arm64.whl.metadata (6.4 kB)
+Collecting sumo-data>=1.27.1 (from eclipse-sumo==1.27.1)
+  Downloading sumo_data-1.29.0-py3-none-macosx_15_0_arm64.whl.metadata (6.4 kB)
+Downloading eclipse_sumo-1.27.1-py3-none-macosx_14_0_arm64.whl (53.8 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 53.8/53.8 MB 4.8 MB/s  0:00:11
+Downloading sumo_data-1.29.0-py3-none-macosx_15_0_arm64.whl (123.9 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 123.9/123.9 MB 6.2 MB/s  0:00:20
+Installing collected packages: sumo-data, eclipse-sumo
+  Attempting uninstall: eclipse-sumo
+    Found existing installation: eclipse-sumo 1.20.0
+    Uninstalling eclipse-sumo-1.20.0:
+      Successfully uninstalled eclipse-sumo-1.20.0
+
+Successfully installed eclipse-sumo-1.27.1 sumo-data-1.29.0
+No broken requirements found.
+dyld[26340]: Library not loaded: @loader_path/../../sumo_data/.libs/libproj.25.9.8.1.dylib
+  Referenced from: <97934E67-352E-3B9F-A1CD-D6A492A72834> /Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/site-packages/sumo/bin/sumo
+  Reason: tried: '/Users/dukangshao/Documents/车辆通信实验/.conda-smarts/lib/python3.9/site-packages/sumo/bin/../../sumo_data/.libs/libproj.25.9.8.1.dylib' (no such file)
